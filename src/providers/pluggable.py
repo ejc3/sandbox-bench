@@ -167,7 +167,7 @@ class BlaxelProvider(SandboxProvider):
             "POST",
             "https://api.blaxel.ai/v0/sandboxes",
             self._headers(),
-            {"metadata": {"name": name}, "spec": {"runtime": {"memory": 4096}}},
+            {"metadata": {"name": name}, "spec": {"runtime": {"image": "blaxel/py-app:latest", "memory": 4096}}},
         )
         return {"name": name, "url": (m.get("metadata") or {}).get("url") or f"https://sbx-{name}.bl.run"}
 
