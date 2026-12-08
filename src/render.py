@@ -40,6 +40,26 @@ def detect_shifts(current: dict[str, Any], previous: dict[str, Any] | None) -> d
     fastest = min((r for r in cur_live if _p50(r, "cold_boot_ms") is not None and r["id"] != "github-actions"), key=lambda r: _p50(r, "cold_boot_ms"), default=None)
     cheapest = min((r for r in cur_live if (r.get("cost") or {}).get("usd_per_1k_short_tasks") is not None), key=lambda r: r["cost"]["usd_per_1k_short_tasks"], default=None)
 
+    # Flag providers >10x slower than the fastest live sandbox on cold boot or E2E
+    fastest_cold = _p50(fastest, "cold_boot_ms") if fastest else None
+    fastest_e2e_rec = min((r for r in cur_live if _p50(r, "e2e_ms") is not None and r["id"] != "github-actions"), key=lambda r: _p50(r, "e2e_ms"), default=None)
+    fastest_e2e = _p50(fastest_e2e_rec, "e2e_ms") if fastest_e2e_rec else None
+    slow_outliers: list[str] = []
+    for r in cur_live:
+        if r["id"] == "github-actions":
+            continue
+        c_ms = _p50(r, "cold_boot_ms")
+        e_ms = _p50(r, "e2e_ms")
+        reasons = []
+        if fastest_cold and c_ms and c_ms > fastest_cold * 10.0:
+            reasons.append(f"cold boot {c_ms / fastest_cold:.1f}x slower")
+        if fastest_e2e and e_ms and e_ms > fastest_e2e * 10.0:
+            reasons.append(f"E2E {e_ms / fastest_e2e:.1f}x slower")
+        r["slow_outlier"] = bool(reasons)
+        r["slow_outlier_reason"] = ", ".join(reasons) if reasons else None
+        if reasons:
+            slow_outliers.append(f"`{r['name']}` ({', '.join(reasons)})")
+
     if previous:
         prev_by_id = {r["id"]: r for r in previous.get("results", [])}
         prev_live = [r for r in previous.get("results", []) if r.get("status") == "ok"]
@@ -72,6 +92,7 @@ def detect_shifts(current: dict[str, Any], previous: dict[str, Any] | None) -> d
         "has_shifts": len(shifts) > 0,
         "fastest_live": fastest["name"] if fastest else None,
         "cheapest_live": cheapest["name"] if cheapest else None,
+        "slow_outliers": slow_outliers,
         "shifts": shifts,
     }
 
@@ -96,8 +117,9 @@ def render_markdown(current: dict[str, Any], shift_report: dict[str, Any]) -> st
     ]
     for r in measured:
         c = r.get("cost") or {}
+        st_label = f"`{r['status']}`" + (" (`>10x slower`)" if r.get("slow_outlier") else "")
         lines.append(
-            f"| {r['name']} | `{r['status']}` | {_fmt_ms(_p50(r, 'cold_boot_ms'))} | {_fmt_ms(_p50(r, 'warm_exec_ms'))} "
+            f"| {r['name']} | {st_label} | {_fmt_ms(_p50(r, 'cold_boot_ms'))} | {_fmt_ms(_p50(r, 'warm_exec_ms'))} "
             f"| {_fmt_ms(_p50(r, 'workload_wall_ms'))} | {_fmt_ms(_p50(r, 'e2e_ms'))} | {_fmt_ms(_p50(r, 'suspend_resume_ms'))} "
             f"| {_fmt_usd(c.get('usd_per_hr_active'), 4)} | {_fmt_usd(c.get('usd_per_1k_short_tasks'), 3)} "
             f"| {_fmt_usd(c.get('usd_per_1k_ci_checks'), 2)} | `{c.get('basis', 'list-rate')}` |"
@@ -259,7 +281,7 @@ function makeSortableTable(elId, cols, items) {{
 
 makeSortableTable("tbl-live", [
   {{ label:"Provider", val:r=>r.name, fmt:r=>`<strong>${{r.name}}</strong><div style="color:var(--muted);font-size:11px">${{r.spec||""}}</div>` }},
-  {{ label:"Status", val:r=>r.status, fmt:r=>`<span class="badge ${{r.status}}">${{r.status}}</span>` }},
+  {{ label:"Status", val:r=>r.status, fmt:r=>`<span class="badge ${{r.status}}">${{r.status}}</span>` + (r.slow_outlier ? ` <span class="badge error" title="${{r.slow_outlier_reason||''}}">&gt;10x slower</span>` : "") }},
   {{ label:"Cold Boot", num:true, defaultSort:true, val:r=>p50(r,"cold_boot_ms"), fmt:r=>fmtMs(p50(r,"cold_boot_ms")) }},
   {{ label:"Warm Exec", num:true, val:r=>p50(r,"warm_exec_ms"), fmt:r=>fmtMs(p50(r,"warm_exec_ms")) }},
   {{ label:"Workload", num:true, val:r=>p50(r,"workload_wall_ms"), fmt:r=>fmtMs(p50(r,"workload_wall_ms")) }},
