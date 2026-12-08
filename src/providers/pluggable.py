@@ -83,6 +83,7 @@ class ModalProvider(SandboxProvider):
         import os
         os.environ["MODAL_TOKEN_ID"] = self.env["MODAL_TOKEN_ID"]
         os.environ["MODAL_TOKEN_SECRET"] = self.env["MODAL_TOKEN_SECRET"]
+        os.environ.setdefault("MODAL_IMAGE_BUILDER_VERSION", "2025.06")
         import modal  # type: ignore
 
         app = modal.App.lookup("sandbox-bench", create_if_missing=True)
@@ -134,7 +135,7 @@ class FlyMachinesProvider(SandboxProvider):
             "POST",
             f"https://api.machines.dev/v1/apps/{handle['app']}/machines/{handle['id']}/exec",
             self._headers(),
-            {"cmd": ["/bin/sh", "-c", cmd], "timeout": timeout_s},
+            {"command": ["/bin/sh", "-c", cmd], "timeout": timeout_s},
             timeout=timeout_s + 15,
         )
         return ExecResult(
