@@ -1,11 +1,14 @@
 {
   "date": "2026-12-08",
-  "has_shifts": false,
+  "has_shifts": true,
   "fastest_live": "Vercel Sandbox",
   "cheapest_live": "InstaBox",
   "slow_outliers": [
-    "`AWS EC2 Spot (us-east-2)` (cold boot 14.5x slower)",
-    "`AWS EC2 Spot (us-west-1)` (cold boot 12.7x slower)"
+    "`AWS EC2 Spot (us-east-2)` (cold boot 16.3x slower, E2E 13.8x slower)",
+    "`AWS EC2 Spot (us-west-1)` (cold boot 15.1x slower, E2E 12.8x slower)"
   ],
-  "shifts": []
+  "shifts": [
+    "**FAILED**: `Modal` failed all rounds (ConflictError: Image builder version 2023.12 is no longer supported by this client version. Use 2025.06 by setting `MODAL_IMAGE_BUILDER_VERSION`, or `image_builder_version` in your `.modal.toml` profile, or ask a workspace manager to raise the workspace's default image builder version or the environment's image builder override. Existing images can still be used with `Image.from_id` or `Image.from_name`.)",
+    "**FAILED**: `Fly.io Machines` failed all rounds (RuntimeError: POST https://api.machines.dev/v1/apps/ejc3-sandbox-bench/machines/83d366cd131418/exec HTTP 400: {\"error\":\"body is missing command: json: cannot unmarshal array into Go struct field machineExecRequestRaw.cmd of type string\"}\n)"
+  ]
 }
