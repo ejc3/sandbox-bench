@@ -42,7 +42,7 @@ jobs:
           python3 -m pip install --upgrade pip
           pip install -r requirements.txt
           # Optional SDKs for pluggable providers (ignored gracefully if unavailable)
-          pip install e2b daytona modal koyeb-sdk || true
+          pip install e2b daytona modal koyeb-sdk upstash-box || true
 
       - name: Configure AWS credentials via OIDC
         uses: aws-actions/configure-aws-credentials@v4

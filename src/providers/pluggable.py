@@ -80,6 +80,9 @@ class ModalProvider(SandboxProvider):
     provider_id = "modal"
 
     def create(self, run_tag: str) -> Any:
+        import os
+        os.environ["MODAL_TOKEN_ID"] = self.env["MODAL_TOKEN_ID"]
+        os.environ["MODAL_TOKEN_SECRET"] = self.env["MODAL_TOKEN_SECRET"]
         import modal  # type: ignore
 
         app = modal.App.lookup("sandbox-bench", create_if_missing=True)
@@ -273,26 +276,22 @@ class SpritesProvider(SandboxProvider):
 class UpstashBoxProvider(SandboxProvider):
     provider_id = "upstash-box"
 
-    def _headers(self) -> dict[str, str]:
-        return {"Authorization": f"Bearer {self.env['UPSTASH_BOX_API_KEY']}"}
+    def create(self, run_tag: str) -> Any:
+        from upstash_box import Box  # type: ignore
 
-    def create(self, run_tag: str) -> dict[str, Any]:
-        _, r = _http_json("POST", "https://box.upstash.com/v1/boxes", self._headers(), {"name": run_tag})
-        return {"id": r["id"]}
-
-    def exec(self, handle: dict[str, Any], cmd: str, timeout_s: int = 120) -> ExecResult:
-        _, r = _http_json(
-            "POST",
-            f"https://box.upstash.com/v1/boxes/{handle['id']}/exec",
-            self._headers(),
-            {"command": ["bash", "-lc", cmd], "timeout": timeout_s},
-            timeout=timeout_s + 15,
+        return Box.create(
+            api_key=self.env["UPSTASH_BOX_API_KEY"],
+            runtime="python",
+            size="small",
         )
+
+    def exec(self, handle: Any, cmd: str, timeout_s: int = 120) -> ExecResult:
+        r = handle.exec.command(cmd)
         return ExecResult(
-            exit_code=int(r.get("exitCode", r.get("exit_code", 0))),
-            stdout=r.get("stdout") or "",
-            stderr=r.get("stderr") or "",
+            exit_code=int(getattr(r, "exit_code", 0) or 0),
+            stdout=getattr(r, "stdout", None) or getattr(r, "result", "") or "",
+            stderr=getattr(r, "stderr", "") or "",
         )
 
-    def destroy(self, handle: dict[str, Any]) -> None:
-        _http_json("DELETE", f"https://box.upstash.com/v1/boxes/{handle['id']}", self._headers())
+    def destroy(self, handle: Any) -> None:
+        handle.delete()
