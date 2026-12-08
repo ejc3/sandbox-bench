@@ -1,0 +1,735 @@
+{
+  "source": "Camilo Corzo (@Jccorzot) Nov 29, 2026 Sandbox Providers Rankings",
+  "source_url": "https://x.com/Jccorzot/status/2127213811971088882",
+  "reference_spec": "2 vCPU / 4 GiB RAM",
+  "providers": [
+    {
+      "id": "instabox",
+      "name": "InstaBox",
+      "adapter": "instabox",
+      "tier": "live-ready",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "INSTABOX_API_KEY"
+      ],
+      "signup_url": "https://instabox.sh",
+      "spec": "2 vCPU / 4 GiB (or 4 vCPU / 8 GiB min)",
+      "suspend_supported": true,
+      "notes": "API key already in Secrets Manager; #11 cheapest Linux ($0.017/h) & #2 features (9/11).",
+      "nov29_price_rank": 11,
+      "list_price_hr": 0.017,
+      "billing_unit": "second",
+      "idle_price_hr": 0.017,
+      "free_hours": 0,
+      "free_cadence": null
+    },
+    {
+      "id": "vercel-sandbox",
+      "name": "Vercel Sandbox",
+      "adapter": "vercel_sandbox",
+      "tier": "live-ready",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "VERCEL_TOKEN",
+        "VERCEL_TEAM_ID",
+        "VERCEL_PROJECT_ID"
+      ],
+      "signup_url": "https://vercel.com/docs/vercel-sandbox",
+      "spec": "2 vCPU / 4 GiB (Active CPU + memory)",
+      "suspend_supported": false,
+      "notes": "Vercel token already in Secrets Manager; bills Active CPU + provisioned RAM.",
+      "nov29_price_rank": 160,
+      "list_price_hr": 0.341,
+      "billing_unit": "second",
+      "idle_price_hr": 0.213,
+      "free_hours": 2.5,
+      "free_cadence": "every month"
+    },
+    {
+      "id": "aws-lambda",
+      "name": "AWS Lambda MicroVMs",
+      "adapter": "aws_lambda",
+      "tier": "live-ready",
+      "category": "aws-baseline",
+      "env_vars": [
+        "AWS_REGION",
+        "SANDBOX_BENCH_LAMBDA_ARN"
+      ],
+      "signup_url": "https://aws.amazon.com/lambda/",
+      "spec": "3008 MB (~1.76 vCPU) Python 3.12 Firecracker",
+      "suspend_supported": false,
+      "notes": "AWS baseline in us-east-2; measures both forced-cold and warm Firecracker MicroVMs.",
+      "nov29_price_rank": 151,
+      "list_price_hr": 0.252,
+      "billing_unit": "second",
+      "idle_price_hr": 0.252,
+      "free_hours": 0,
+      "free_cadence": null
+    },
+    {
+      "id": "aws-ec2-spot-ohio",
+      "name": "AWS EC2 Spot (us-east-2)",
+      "adapter": "aws_ec2_spot",
+      "tier": "live-ready",
+      "category": "aws-baseline",
+      "env_vars": [
+        "SANDBOX_BENCH_OHIO_SUBNET_ID",
+        "SANDBOX_BENCH_OHIO_SG_ID",
+        "SANDBOX_BENCH_INSTANCE_PROFILE"
+      ],
+      "signup_url": "https://aws.amazon.com/ec2/spot/",
+      "spec": "c7i.large / c6a.large (2 vCPU / 4 GiB) Spot",
+      "list_price_hr_override": 0.025,
+      "billing_unit_override": "second",
+      "suspend_supported": false,
+      "notes": "Live Ohio spot price fetched per run via DescribeSpotPriceHistory; SSM exec (no SSH).",
+      "nov29_price_rank": null,
+      "list_price_hr": 0.025,
+      "billing_unit": "second",
+      "idle_price_hr": 0.025,
+      "free_hours": 0,
+      "free_cadence": null
+    },
+    {
+      "id": "aws-ec2-spot-west",
+      "name": "AWS EC2 Spot (us-west-1)",
+      "adapter": "aws_ec2_spot",
+      "tier": "live-ready",
+      "category": "aws-baseline",
+      "env_vars": [
+        "SANDBOX_BENCH_WEST_SUBNET_ID",
+        "SANDBOX_BENCH_WEST_SG_ID",
+        "SANDBOX_BENCH_INSTANCE_PROFILE"
+      ],
+      "signup_url": "https://aws.amazon.com/ec2/spot/",
+      "spec": "c7i.large / c6a.large (2 vCPU / 4 GiB) Spot",
+      "list_price_hr_override": 0.048,
+      "billing_unit_override": "second",
+      "suspend_supported": false,
+      "notes": "Direct comparison against us-east-2 spot pricing and cold-boot time.",
+      "nov29_price_rank": null,
+      "list_price_hr": 0.048,
+      "billing_unit": "second",
+      "idle_price_hr": 0.048,
+      "free_hours": 0,
+      "free_cadence": null
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions (ubuntu-latest)",
+      "adapter": "local_runner",
+      "tier": "live-ready",
+      "category": "ci-baseline",
+      "env_vars": [],
+      "signup_url": "https://github.com/features/actions",
+      "spec": "4 vCPU / 16 GiB hosted Linux runner",
+      "list_price_hr_override": 0.36,
+      "billing_unit_override": "minute",
+      "suspend_supported": false,
+      "notes": "Baseline running directly on the weekly benchmark GitHub Actions runner ($0.006/min).",
+      "nov29_price_rank": null,
+      "list_price_hr": 0.36,
+      "billing_unit": "minute",
+      "idle_price_hr": 0.36,
+      "free_hours": 0,
+      "free_cadence": null
+    },
+    {
+      "id": "fcvm-ref",
+      "name": "fcvm (self-hosted reference)",
+      "adapter": "fcvm_ref",
+      "tier": "reference",
+      "category": "self-hosted-baseline",
+      "env_vars": [],
+      "signup_url": "https://github.com/ejc3/fcvm",
+      "spec": "Firecracker snapshot restore on m8gd/c7gd.metal Spot",
+      "list_price_hr_override": 0.008,
+      "billing_unit_override": "second",
+      "suspend_supported": true,
+      "notes": "Reference baseline from ejc3/fcvm bench/boot-race & computesdk (~$0.008/2vCPU-hr on Ohio spot metal).",
+      "nov29_price_rank": null,
+      "list_price_hr": 0.008,
+      "billing_unit": "second",
+      "idle_price_hr": 0.008,
+      "free_hours": 0,
+      "free_cadence": null
+    },
+    {
+      "id": "cloudflare-sandbox",
+      "name": "Cloudflare Sandbox SDK (Containers)",
+      "adapter": "cloudflare_sandbox",
+      "tier": "pluggable",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "CLOUDFLARE_SANDBOX_URL",
+        "CLOUDFLARE_SANDBOX_TOKEN"
+      ],
+      "signup_url": "https://developers.cloudflare.com/sandbox/",
+      "spec": "2 vCPU / 4 GiB Container (10 ms billing)",
+      "suspend_supported": true,
+      "notes": "Billed per 10ms; deploy tiny Cloudflare Sandbox Worker and set URL+token to activate.",
+      "nov29_price_rank": 122,
+      "list_price_hr": 0.18,
+      "billing_unit": "10ms",
+      "idle_price_hr": 0.108,
+      "free_hours": 3.1,
+      "free_cadence": "every month"
+    },
+    {
+      "id": "e2b",
+      "name": "E2B",
+      "adapter": "e2b",
+      "tier": "pluggable",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "E2B_API_KEY"
+      ],
+      "signup_url": "https://e2b.dev",
+      "spec": "2 vCPU / 4 GiB Firecracker",
+      "suspend_supported": true,
+      "notes": "604h free (one time); industry standard agent sandbox.",
+      "nov29_price_rank": 102,
+      "list_price_hr": 0.166,
+      "billing_unit": "second",
+      "idle_price_hr": 0.166,
+      "free_hours": 604.0,
+      "free_cadence": "one time"
+    },
+    {
+      "id": "daytona",
+      "name": "Daytona",
+      "adapter": "daytona",
+      "tier": "pluggable",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "DAYTONA_API_KEY"
+      ],
+      "signup_url": "https://www.daytona.io",
+      "spec": "2 vCPU / 4 GiB",
+      "suspend_supported": true,
+      "notes": "#1 on Nov 29 feature list (10/11); 1,208h free (one time).",
+      "nov29_price_rank": 101,
+      "list_price_hr": 0.166,
+      "billing_unit": "second",
+      "idle_price_hr": 0.166,
+      "free_hours": 1208.0,
+      "free_cadence": "one time"
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "adapter": "modal",
+      "tier": "pluggable",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "MODAL_TOKEN_ID",
+        "MODAL_TOKEN_SECRET"
+      ],
+      "signup_url": "https://modal.com",
+      "spec": "2 vCPU / 4 GiB gVisor/microVM",
+      "suspend_supported": false,
+      "notes": "126h free every month ($30/mo credit); strong cold-start & burst scaling.",
+      "nov29_price_rank": 140,
+      "list_price_hr": 0.238,
+      "billing_unit": "second",
+      "idle_price_hr": 0.238,
+      "free_hours": 126.0,
+      "free_cadence": "every month"
+    },
+    {
+      "id": "fly-machines",
+      "name": "Fly.io Machines",
+      "adapter": "fly_machines",
+      "tier": "pluggable",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "FLY_API_TOKEN",
+        "FLY_APP_NAME"
+      ],
+      "signup_url": "https://fly.io/docs/machines/",
+      "spec": "2 shared/perf vCPU / 4 GiB Firecracker",
+      "suspend_supported": true,
+      "notes": "$0.035/h (#28 cheapest) + 142h/mo free; pure REST api.machines.dev.",
+      "nov29_price_rank": 28,
+      "list_price_hr": 0.035,
+      "billing_unit": "second",
+      "idle_price_hr": 0.035,
+      "free_hours": 142.0,
+      "free_cadence": "every month"
+    },
+    {
+      "id": "blaxel",
+      "name": "Blaxel",
+      "adapter": "blaxel",
+      "tier": "pluggable",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "BLAXEL_API_KEY",
+        "BLAXEL_WORKSPACE"
+      ],
+      "signup_url": "https://blaxel.ai",
+      "spec": "2 vCPU / 4 GiB perpetual sandbox",
+      "suspend_supported": true,
+      "notes": "1,208h free (one time); fast standby resume.",
+      "nov29_price_rank": 100,
+      "list_price_hr": 0.166,
+      "billing_unit": "second",
+      "idle_price_hr": 0.166,
+      "free_hours": 1208.0,
+      "free_cadence": "one time"
+    },
+    {
+      "id": "koyeb",
+      "name": "Koyeb Sandboxes",
+      "adapter": "koyeb",
+      "tier": "pluggable",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "KOYEB_API_TOKEN"
+      ],
+      "signup_url": "https://www.koyeb.com",
+      "spec": "2 vCPU / 4 GiB microVM",
+      "suspend_supported": false,
+      "notes": "$0.029/h (#23 cheapest), billed per second.",
+      "nov29_price_rank": 23,
+      "list_price_hr": 0.029,
+      "billing_unit": "second",
+      "idle_price_hr": 0.029,
+      "free_hours": 0,
+      "free_cadence": null
+    },
+    {
+      "id": "sprites",
+      "name": "Fly.io Sprites",
+      "adapter": "sprites",
+      "tier": "pluggable",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "SPRITES_TOKEN"
+      ],
+      "signup_url": "https://sprites.dev",
+      "spec": "Persistent Firecracker Sprite",
+      "suspend_supported": true,
+      "notes": "30h/mo free; checkpoint/restore & persistent disk.",
+      "nov29_price_rank": 99,
+      "list_price_hr": 0.165,
+      "billing_unit": "hour",
+      "idle_price_hr": 0.126,
+      "free_hours": 30.0,
+      "free_cadence": "every month"
+    },
+    {
+      "id": "upstash-box",
+      "name": "Upstash Box",
+      "adapter": "upstash_box",
+      "tier": "pluggable",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "UPSTASH_BOX_API_KEY"
+      ],
+      "signup_url": "https://upstash.com",
+      "spec": "2 vCPU / 4 GiB",
+      "suspend_supported": false,
+      "notes": "2.5h/mo free, $0.20/h billed per second.",
+      "nov29_price_rank": 130,
+      "list_price_hr": 0.2,
+      "billing_unit": "second",
+      "idle_price_hr": 0.1,
+      "free_hours": 2.5,
+      "free_cadence": "every month"
+    },
+    {
+      "id": "agent37",
+      "name": "Agent37",
+      "adapter": null,
+      "tier": "watchlist",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "AGENT37_API_KEY"
+      ],
+      "signup_url": "https://agent37.com",
+      "spec": "2 vCPU / 4 GiB",
+      "suspend_supported": false,
+      "notes": "#1 cheapest on Nov 29 list ($0.006/h, 829h free).",
+      "nov29_price_rank": 1,
+      "list_price_hr": 0.006,
+      "billing_unit": "minute",
+      "idle_price_hr": 0.006,
+      "free_hours": 829.0,
+      "free_cadence": "one time"
+    },
+    {
+      "id": "cathedral",
+      "name": "Cathedral",
+      "adapter": null,
+      "tier": "watchlist",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "CATHEDRAL_API_KEY"
+      ],
+      "signup_url": "",
+      "spec": "2 vCPU / 4 GiB",
+      "suspend_supported": false,
+      "notes": "#2 cheapest ($0.01/h, billed per second).",
+      "nov29_price_rank": 2,
+      "list_price_hr": 0.01,
+      "billing_unit": "second",
+      "idle_price_hr": 0.01,
+      "free_hours": 0,
+      "free_cadence": null
+    },
+    {
+      "id": "hf-sandboxes",
+      "name": "Hugging Face Sandboxes",
+      "adapter": null,
+      "tier": "watchlist",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "HF_TOKEN"
+      ],
+      "signup_url": "https://huggingface.co",
+      "spec": "2 vCPU / 4 GiB",
+      "suspend_supported": false,
+      "notes": "#3 cheapest ($0.01/h, billed per minute).",
+      "nov29_price_rank": 3,
+      "list_price_hr": 0.01,
+      "billing_unit": "minute",
+      "idle_price_hr": 0.01,
+      "free_hours": 0,
+      "free_cadence": null
+    },
+    {
+      "id": "zipbox",
+      "name": "Zipbox",
+      "adapter": null,
+      "tier": "watchlist",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "ZIPBOX_API_KEY"
+      ],
+      "signup_url": "",
+      "spec": "2 vCPU / 4 GiB",
+      "suspend_supported": false,
+      "notes": "#7 cheapest ($0.014/h) & #3 free tier (1,825h free).",
+      "nov29_price_rank": 7,
+      "list_price_hr": 0.014,
+      "billing_unit": "second",
+      "idle_price_hr": 0.014,
+      "free_hours": 1825.0,
+      "free_cadence": "one time"
+    },
+    {
+      "id": "openscale",
+      "name": "OpenScale Sandboxes",
+      "adapter": null,
+      "tier": "watchlist",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "OPENSCALE_API_KEY"
+      ],
+      "signup_url": "",
+      "spec": "2 vCPU / 4 GiB",
+      "suspend_supported": false,
+      "notes": "#1 free tier (5,882h free) & #12 cheapest ($0.017/h).",
+      "nov29_price_rank": 12,
+      "list_price_hr": 0.017,
+      "billing_unit": "second",
+      "idle_price_hr": 0.017,
+      "free_hours": 5882.0,
+      "free_cadence": "one time"
+    },
+    {
+      "id": "beam",
+      "name": "Beam",
+      "adapter": null,
+      "tier": "watchlist",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "BEAM_TOKEN"
+      ],
+      "signup_url": "https://www.beam.cloud",
+      "spec": "2 vCPU / 4 GiB",
+      "suspend_supported": false,
+      "notes": "$0.044/h billed per millisecond (#33).",
+      "nov29_price_rank": 33,
+      "list_price_hr": 0.044,
+      "billing_unit": "ms",
+      "idle_price_hr": 0.044,
+      "free_hours": 0,
+      "free_cadence": null
+    },
+    {
+      "id": "northflank",
+      "name": "Northflank",
+      "adapter": null,
+      "tier": "watchlist",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "NORTHFLANK_API_TOKEN"
+      ],
+      "signup_url": "https://northflank.com",
+      "spec": "2 vCPU / 4 GiB",
+      "suspend_supported": false,
+      "notes": "300h free every month, $0.067/h billed per second.",
+      "nov29_price_rank": 49,
+      "list_price_hr": 0.067,
+      "billing_unit": "second",
+      "idle_price_hr": 0.067,
+      "free_hours": 300.0,
+      "free_cadence": "every month"
+    },
+    {
+      "id": "hopx",
+      "name": "HopX",
+      "adapter": null,
+      "tier": "watchlist",
+      "category": "linux-sandbox",
+      "env_vars": [
+        "HOPX_API_KEY"
+      ],
+      "signup_url": "https://hopx.ai",
+      "spec": "2 vCPU / 4 GiB",
+      "suspend_supported": false,
+      "notes": "1,208h free (one time), $0.166/h billed per second.",
+      "nov29_price_rank": 105,
+      "list_price_hr": 0.166,
+      "billing_unit": "second",
+      "idle_price_hr": 0.166,
+      "free_hours": 1208.0,
+      "free_cadence": "one time"
+    },
+    {
+      "id": "namespace",
+      "name": "Namespace",
+      "adapter": null,
+      "tier": "watchlist",
+      "category": "ci-mac-linux",
+      "env_vars": [
+        "NSC_TOKEN"
+      ],
+      "signup_url": "https://namespace.so",
+      "spec": "Linux $0.18/h, macOS $2.40/h",
+      "suspend_supported": false,
+      "notes": "Already used for Mac/Linux CI across ejc3 & dolphin-labs-hq.",
+      "nov29_price_rank": 124,
+      "list_price_hr": 0.18,
+      "billing_unit": "minute",
+      "idle_price_hr": 0.18,
+      "free_hours": 0,
+      "free_cadence": null
+    }
+  ],
+  "full_nov29_linux_count": 171,
+  "top_30_nov29_cheapest": [
+    {
+      "rank": 1,
+      "name": "Agent37",
+      "price_hr": 0.006,
+      "billing_unit": "minute",
+      "note": "billed per minute"
+    },
+    {
+      "rank": 2,
+      "name": "Cathedral",
+      "price_hr": 0.01,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 3,
+      "name": "Hugging Face Sandboxes",
+      "price_hr": 0.01,
+      "billing_unit": "minute",
+      "note": "billed per minute"
+    },
+    {
+      "rank": 4,
+      "name": "Workpaper",
+      "price_hr": 0.01,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 5,
+      "name": "Molted",
+      "price_hr": 0.011,
+      "billing_unit": "monthly",
+      "note": "monthly plan"
+    },
+    {
+      "rank": 6,
+      "name": "Krova Cloud",
+      "price_hr": 0.012,
+      "billing_unit": "minute",
+      "note": "billed per minute"
+    },
+    {
+      "rank": 7,
+      "name": "Zipbox",
+      "price_hr": 0.014,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 8,
+      "name": "Rayrun",
+      "price_hr": 0.015,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 9,
+      "name": "Orble",
+      "price_hr": 0.015,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 10,
+      "name": "Lizard",
+      "price_hr": 0.016,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 11,
+      "name": "InstaBox",
+      "price_hr": 0.017,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 12,
+      "name": "OpenScale Sandboxes",
+      "price_hr": 0.017,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 13,
+      "name": "Zode",
+      "price_hr": 0.018,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 14,
+      "name": "boat",
+      "price_hr": 0.018,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 15,
+      "name": "Munito",
+      "price_hr": 0.018,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 16,
+      "name": "Sandboxer",
+      "price_hr": 0.018,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 17,
+      "name": "Zerops",
+      "price_hr": 0.018,
+      "billing_unit": "minute",
+      "note": "billed per minute"
+    },
+    {
+      "rank": 18,
+      "name": "Shellbox",
+      "price_hr": 0.02,
+      "billing_unit": "minute",
+      "note": "billed per minute"
+    },
+    {
+      "rank": 19,
+      "name": "Maritime",
+      "price_hr": 0.022,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 20,
+      "name": "agental",
+      "price_hr": 0.027,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 21,
+      "name": "BoltzLabs",
+      "price_hr": 0.028,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 22,
+      "name": "Dory",
+      "price_hr": 0.029,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 23,
+      "name": "Koyeb Sandboxes",
+      "price_hr": 0.029,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 24,
+      "name": "Celesto",
+      "price_hr": 0.03,
+      "billing_unit": "hour",
+      "note": "billed per hour"
+    },
+    {
+      "rank": 25,
+      "name": "Nodion Sandboxes",
+      "price_hr": 0.031,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 26,
+      "name": "briq",
+      "price_hr": 0.035,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 27,
+      "name": "Kubi",
+      "price_hr": 0.035,
+      "billing_unit": "minute",
+      "note": "billed per minute"
+    },
+    {
+      "rank": 28,
+      "name": "Fly.io Machines",
+      "price_hr": 0.035,
+      "billing_unit": "second",
+      "note": "billed per second"
+    },
+    {
+      "rank": 29,
+      "name": "Nodus Compute",
+      "price_hr": 0.036,
+      "billing_unit": "second",
+      "note": ""
+    },
+    {
+      "rank": 30,
+      "name": "Alibaba Cloud Agent Sandbox (ACS)",
+      "price_hr": 0.037,
+      "billing_unit": "second",
+      "note": "billed per second"
+    }
+  ]
+}

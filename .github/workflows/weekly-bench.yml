@@ -1,0 +1,113 @@
+name: Weekly Sandbox Benchmark
+
+on:
+  schedule:
+    # Mondays at 10:00 UTC
+    - cron: "0 10 * * 1"
+  workflow_dispatch:
+    inputs:
+      rounds:
+        description: "Benchmark rounds per provider"
+        required: false
+        default: "3"
+      providers:
+        description: "Comma-separated provider IDs (blank = all configured)"
+        required: false
+        default: ""
+
+permissions:
+  id-token: write
+  contents: write
+  issues: write
+
+concurrency:
+  group: weekly-sandbox-bench
+  cancel-in-progress: false
+
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python3 -m pip install --upgrade pip
+          pip install -r requirements.txt
+          # Optional SDKs for pluggable providers (ignored gracefully if unavailable)
+          pip install e2b daytona modal koyeb-sdk || true
+
+      - name: Configure AWS credentials via OIDC
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::928413605543:role/sandbox-bench-runner
+          aws-region: us-west-1
+
+      - name: Run sandbox benchmarks
+        env:
+          AWS_REGION: us-east-2
+        run: |
+          ROUNDS="${{ github.event.inputs.rounds || '3' }}"
+          PROVIDERS="${{ github.event.inputs.providers || '' }}"
+          python3 -m src.runner \
+            --rounds "$ROUNDS" \
+            --providers "$PROVIDERS" \
+            --secret-id sandbox-bench/providers \
+            --secret-region us-west-1
+
+      - name: Render leaderboard and shift report
+        run: python3 -m src.render
+
+      - name: Commit and publish updated results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history/ LEADERBOARD.md docs/index.html
+          if ! git diff --cached --quiet; then
+            DATE=$(date -u +%Y-%m-%d)
+            git commit -m "bench: weekly sandbox run ($DATE)"
+            git push origin HEAD:main
+          fi
+
+      - name: Report shifts on tracking issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+
+          shift = json.loads(open("history/shift_report.json").read())
+          if not shift.get("has_shifts"):
+              print("No significant shifts this week.")
+              raise SystemExit(0)
+
+          title = "Weekly Sandbox Benchmark Shift Report"
+          out = subprocess.check_output(
+              ["gh", "issue", "list", "--state", "open", "--search", f'"{title}" in:title', "--json", "number,title"],
+              text=True,
+          )
+          issues = [i for i in json.loads(out) if i["title"] == title]
+          if issues:
+              num = str(issues[0]["number"])
+          else:
+              url = subprocess.check_output(
+                  ["gh", "issue", "create", "--title", title, "--body", "Automated weekly alerts when a sandbox provider changes >30% in cold boot, fails, or takes #1 fastest/cheapest."],
+                  text=True,
+              ).strip()
+              num = url.rstrip("/").split("/")[-1]
+
+          lines = [
+              f"### Weekly Shift Report ({shift['date']})",
+              f"- Fastest live cold boot: **{shift.get('fastest_live') or '—'}**",
+              f"- Cheapest / 1k short tasks: **{shift.get('cheapest_live') or '—'}**",
+              "",
+          ] + [f"- {s}" for s in shift["shifts"]]
+          subprocess.check_call(["gh", "issue", "comment", num, "--body", "\n".join(lines)])
+          PY
