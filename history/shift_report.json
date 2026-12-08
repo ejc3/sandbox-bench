@@ -1,13 +1,14 @@
 {
   "date": "2026-12-08",
-  "has_shifts": false,
+  "has_shifts": true,
   "fastest_live": "Vercel Sandbox",
   "cheapest_live": "InstaBox",
   "slow_outliers": [
-    "`InstaBox` (cold boot 17.9x slower, E2E 22.1x slower)",
-    "`AWS EC2 Spot (us-east-2)` (cold boot 17.7x slower, E2E 12.3x slower)",
-    "`AWS EC2 Spot (us-west-1)` (cold boot 17.5x slower, E2E 12.1x slower)",
-    "`Upstash Box` (cold boot 37.2x slower, E2E 24.8x slower)"
+    "`AWS EC2 Spot (us-east-2)` (cold boot 20.2x slower, E2E 13.4x slower)",
+    "`AWS EC2 Spot (us-west-1)` (cold boot 18.7x slower, E2E 12.5x slower)",
+    "`Upstash Box` (cold boot 20.3x slower, E2E 13.2x slower)"
   ],
-  "shifts": []
+  "shifts": [
+    "**FAILED**: `Blaxel` failed all rounds (RuntimeError: POST https://sbx-sb-202612081322-0188-r1-36332-dlbieq.us-pdx-1.bl.run/process HTTP 403: {\"error\":{\"action\":\"Stop and report to the user. Credential valid but has no role here. Only a workspace admin can grant access.\",\"code\":\"FORBIDDEN\",\"dispatch_state\":\"not_dispatched\",\"do_not\":\"Do not retry, do not swap credentials, do not try other workspaces.\",\"docs_url\":\"https://docs.blaxel.ai/Sec)"
+  ]
 }

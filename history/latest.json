@@ -1,7 +1,7 @@
 {
   "schema": "sandbox-bench.v1",
-  "run_id": "202612081308-a2fc",
-  "generated_at": "2026-12-08T13:08:31Z",
+  "run_id": "202612081322-0188",
+  "generated_at": "2026-12-08T13:22:17Z",
   "date": "2026-12-08",
   "rounds": 2,
   "catalog_source": "Camilo Corzo (@Jccorzot) Nov 29, 2026 Sandbox Providers Rankings",
@@ -25,24 +25,24 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 25305.4,
-          "warm_exec_p50_ms": 901.2,
-          "git_clone_ms": 1231.3,
-          "workload_wall_ms": 24819.5,
-          "workload_inner_ms": 32.9,
+          "cold_boot_ms": 2611.8,
+          "warm_exec_p50_ms": 900.7,
+          "git_clone_ms": 1179.5,
+          "workload_wall_ms": 942.9,
+          "workload_inner_ms": 30.9,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 14.3,
-            "json_ms": 5.4,
-            "fs_ms": 6.1,
+            "cpu_ms": 14.2,
+            "json_ms": 4.3,
+            "fs_ms": 5.3,
             "proc_ms": 7.1,
-            "total_ms": 32.9,
+            "total_ms": 30.9,
             "digest": "fb36352dff0e"
           },
-          "suspend_resume_ms": 50898.7,
-          "teardown_ms": 231.5,
+          "suspend_resume_ms": 3085.9,
+          "teardown_ms": 18728.9,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -51,24 +51,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 5539.1,
-          "warm_exec_p50_ms": 1948.0,
-          "git_clone_ms": 2538.2,
-          "workload_wall_ms": 2051.0,
-          "workload_inner_ms": 30.8,
+          "cold_boot_ms": 5811.4,
+          "warm_exec_p50_ms": 1946.1,
+          "git_clone_ms": 2378.2,
+          "workload_wall_ms": 1996.0,
+          "workload_inner_ms": 21.5,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 14.0,
-            "json_ms": 4.3,
-            "fs_ms": 5.1,
-            "proc_ms": 7.3,
-            "total_ms": 30.8,
+            "cpu_ms": 10.7,
+            "json_ms": 2.9,
+            "fs_ms": 3.3,
+            "proc_ms": 4.6,
+            "total_ms": 21.5,
             "digest": "fb36352dff0e"
           },
-          "suspend_resume_ms": 65889.6,
-          "teardown_ms": 279.3,
+          "suspend_resume_ms": 24497.5,
+          "teardown_ms": 190.2,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -77,67 +77,67 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 5539.1,
-          "p50": 15422.3,
-          "p95": 24317.1,
-          "max": 25305.4,
-          "mean": 15422.2
+          "min": 2611.8,
+          "p50": 4211.6,
+          "p95": 5651.4,
+          "max": 5811.4,
+          "mean": 4211.6
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 901.2,
-          "p50": 1424.6,
-          "p95": 1895.7,
-          "max": 1948.0,
-          "mean": 1424.6
+          "min": 900.7,
+          "p50": 1423.4,
+          "p95": 1893.8,
+          "max": 1946.1,
+          "mean": 1423.4
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 1231.3,
-          "p50": 1884.8,
-          "p95": 2472.9,
-          "max": 2538.2,
-          "mean": 1884.8
+          "min": 1179.5,
+          "p50": 1778.8,
+          "p95": 2318.3,
+          "max": 2378.2,
+          "mean": 1778.8
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 2051.0,
-          "p50": 13435.2,
-          "p95": 23681.1,
-          "max": 24819.5,
-          "mean": 13435.2
+          "min": 942.9,
+          "p50": 1469.4,
+          "p95": 1943.3,
+          "max": 1996.0,
+          "mean": 1469.5
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 30.8,
-          "p50": 31.9,
-          "p95": 32.8,
-          "max": 32.9,
-          "mean": 31.9
+          "min": 21.5,
+          "p50": 26.2,
+          "p95": 30.4,
+          "max": 30.9,
+          "mean": 26.2
         },
         "e2e_ms": {
           "n": 2,
-          "min": 7590.1,
-          "p50": 28857.5,
-          "p95": 47998.2,
-          "max": 50124.9,
-          "mean": 28857.5
+          "min": 3554.7,
+          "p50": 5681.0,
+          "p95": 7594.8,
+          "max": 7807.4,
+          "mean": 5681.1
         },
         "suspend_resume_ms": {
           "n": 2,
-          "min": 50898.7,
-          "p50": 58394.2,
-          "p95": 65140.1,
-          "max": 65889.6,
-          "mean": 58394.2
+          "min": 3085.9,
+          "p50": 13791.7,
+          "p95": 23426.9,
+          "max": 24497.5,
+          "mean": 13791.7
         },
         "teardown_ms": {
           "n": 2,
-          "min": 231.5,
-          "p50": 255.4,
-          "p95": 276.9,
-          "max": 279.3,
-          "mean": 255.4
+          "min": 190.2,
+          "p50": 9459.6,
+          "p95": 17802.0,
+          "max": 18728.9,
+          "mean": 9459.6
         }
       },
       "cost": {
@@ -145,8 +145,8 @@
         "billing_unit": "second",
         "usd_per_hr_active": 0.017,
         "usd_per_hr_50pct_idle": 0.017,
-        "usd_per_1k_short_tasks": 0.217,
-        "usd_per_1k_ci_checks": 0.926,
+        "usd_per_1k_short_tasks": 0.165,
+        "usd_per_1k_ci_checks": 0.874,
         "measured_bench_usd": null
       }
     },
@@ -168,24 +168,24 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 858.7,
-          "warm_exec_p50_ms": 438.0,
-          "git_clone_ms": 410.3,
-          "workload_wall_ms": 505.3,
-          "workload_inner_ms": 49.1,
+          "cold_boot_ms": 778.3,
+          "warm_exec_p50_ms": 411.2,
+          "git_clone_ms": 394.1,
+          "workload_wall_ms": 679.7,
+          "workload_inner_ms": 64.0,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 19.2,
-            "json_ms": 6.5,
-            "fs_ms": 5.9,
-            "proc_ms": 17.5,
-            "total_ms": 49.1,
+            "cpu_ms": 29.7,
+            "json_ms": 9.3,
+            "fs_ms": 9.2,
+            "proc_ms": 15.8,
+            "total_ms": 64.0,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 186.2,
+          "teardown_ms": 192.5,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -194,24 +194,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 868.1,
-          "warm_exec_p50_ms": 425.9,
-          "git_clone_ms": 410.4,
-          "workload_wall_ms": 460.4,
-          "workload_inner_ms": 47.7,
+          "cold_boot_ms": 700.1,
+          "warm_exec_p50_ms": 418.4,
+          "git_clone_ms": 442.4,
+          "workload_wall_ms": 699.9,
+          "workload_inner_ms": 73.3,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 19.1,
-            "json_ms": 6.4,
-            "fs_ms": 6.4,
-            "proc_ms": 15.8,
-            "total_ms": 47.7,
+            "cpu_ms": 31.4,
+            "json_ms": 8.9,
+            "fs_ms": 8.8,
+            "proc_ms": 24.2,
+            "total_ms": 73.3,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 150.6,
+          "teardown_ms": 166.9,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -220,51 +220,51 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 858.7,
-          "p50": 863.4,
-          "p95": 867.6,
-          "max": 868.1,
-          "mean": 863.4
+          "min": 700.1,
+          "p50": 739.2,
+          "p95": 774.4,
+          "max": 778.3,
+          "mean": 739.2
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 425.9,
-          "p50": 431.9,
-          "p95": 437.4,
-          "max": 438.0,
-          "mean": 431.9
+          "min": 411.2,
+          "p50": 414.8,
+          "p95": 418.0,
+          "max": 418.4,
+          "mean": 414.8
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 410.3,
-          "p50": 410.4,
-          "p95": 410.4,
-          "max": 410.4,
-          "mean": 410.4
+          "min": 394.1,
+          "p50": 418.2,
+          "p95": 440.0,
+          "max": 442.4,
+          "mean": 418.2
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 460.4,
-          "p50": 482.9,
-          "p95": 503.1,
-          "max": 505.3,
-          "mean": 482.9
+          "min": 679.7,
+          "p50": 689.8,
+          "p95": 698.9,
+          "max": 699.9,
+          "mean": 689.8
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 47.7,
-          "p50": 48.4,
-          "p95": 49.0,
-          "max": 49.1,
-          "mean": 48.4
+          "min": 64.0,
+          "p50": 68.7,
+          "p95": 72.8,
+          "max": 73.3,
+          "mean": 68.7
         },
         "e2e_ms": {
           "n": 2,
-          "min": 1328.5,
-          "p50": 1346.2,
-          "p95": 1362.2,
-          "max": 1364.0,
-          "mean": 1346.2
+          "min": 1400.0,
+          "p50": 1429.0,
+          "p95": 1455.1,
+          "max": 1458.0,
+          "mean": 1429.0
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -276,11 +276,11 @@
         },
         "teardown_ms": {
           "n": 2,
-          "min": 150.6,
-          "p50": 168.4,
-          "p95": 184.4,
-          "max": 186.2,
-          "mean": 168.4
+          "min": 166.9,
+          "p50": 179.7,
+          "p95": 191.2,
+          "max": 192.5,
+          "mean": 179.7
         }
       },
       "cost": {
@@ -311,25 +311,25 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 2186.2,
-          "warm_exec_p50_ms": 125.8,
+          "cold_boot_ms": 2321.6,
+          "warm_exec_p50_ms": 93.8,
           "git_clone_ms": null,
-          "workload_wall_ms": 235.6,
-          "workload_inner_ms": 90.5,
+          "workload_wall_ms": 282.8,
+          "workload_inner_ms": 91.4,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 33.1,
-            "json_ms": 11.6,
-            "fs_ms": 14.2,
-            "proc_ms": 31.7,
-            "total_ms": 90.5,
+            "cpu_ms": 34.0,
+            "json_ms": 11.5,
+            "fs_ms": 14.0,
+            "proc_ms": 31.9,
+            "total_ms": 91.4,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
           "teardown_ms": 0.0,
-          "measured_usd": 1.3659402318750001e-05,
+          "measured_usd": 1.3904194475e-05,
           "live_price_hr": 0.1762503525,
           "meta": {
             "cost_basis": "billed"
@@ -339,25 +339,25 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 2150.7,
-          "warm_exec_p50_ms": 127.5,
+          "cold_boot_ms": 2082.7,
+          "warm_exec_p50_ms": 91.6,
           "git_clone_ms": null,
-          "workload_wall_ms": 259.3,
-          "workload_inner_ms": 94.5,
+          "workload_wall_ms": 259.5,
+          "workload_inner_ms": 95.8,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
             "cpu_ms": 33.6,
-            "json_ms": 11.2,
-            "fs_ms": 14.3,
-            "proc_ms": 35.4,
-            "total_ms": 94.5,
+            "json_ms": 11.6,
+            "fs_ms": 15.3,
+            "proc_ms": 35.3,
+            "total_ms": 95.8,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
           "teardown_ms": 0.0,
-          "measured_usd": 1.405106976875e-05,
+          "measured_usd": 1.620524074375e-05,
           "live_price_hr": 0.1762503525,
           "meta": {
             "cost_basis": "billed"
@@ -367,19 +367,19 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 2150.7,
-          "p50": 2168.4,
-          "p95": 2184.4,
-          "max": 2186.2,
-          "mean": 2168.4
+          "min": 2082.7,
+          "p50": 2202.1,
+          "p95": 2309.7,
+          "max": 2321.6,
+          "mean": 2202.1
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 125.8,
-          "p50": 126.7,
-          "p95": 127.4,
-          "max": 127.5,
-          "mean": 126.7
+          "min": 91.6,
+          "p50": 92.7,
+          "p95": 93.7,
+          "max": 93.8,
+          "mean": 92.7
         },
         "git_clone_ms": {
           "n": 0,
@@ -391,27 +391,27 @@
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 235.6,
-          "p50": 247.4,
-          "p95": 258.1,
-          "max": 259.3,
-          "mean": 247.4
+          "min": 259.5,
+          "p50": 271.1,
+          "p95": 281.6,
+          "max": 282.8,
+          "mean": 271.1
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 90.5,
-          "p50": 92.5,
-          "p95": 94.3,
-          "max": 94.5,
-          "mean": 92.5
+          "min": 91.4,
+          "p50": 93.6,
+          "p95": 95.6,
+          "max": 95.8,
+          "mean": 93.6
         },
         "e2e_ms": {
           "n": 2,
-          "min": 2410.0,
-          "p50": 2415.9,
-          "p95": 2421.2,
-          "max": 2421.8,
-          "mean": 2415.9
+          "min": 2342.2,
+          "p50": 2473.3,
+          "p95": 2591.3,
+          "max": 2604.4,
+          "mean": 2473.3
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -437,7 +437,7 @@
         "usd_per_hr_50pct_idle": 0.1763,
         "usd_per_1k_short_tasks": 1.616,
         "usd_per_1k_ci_checks": 8.959,
-        "measured_bench_usd": 2.8e-05
+        "measured_bench_usd": 3e-05
       }
     },
     {
@@ -458,24 +458,24 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 15746.2,
-          "warm_exec_p50_ms": 630.5,
+          "cold_boot_ms": 15165.4,
+          "warm_exec_p50_ms": 718.6,
           "git_clone_ms": null,
-          "workload_wall_ms": 1035.0,
-          "workload_inner_ms": 46.0,
+          "workload_wall_ms": 680.4,
+          "workload_inner_ms": 44.7,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 16.5,
-            "json_ms": 7.1,
-            "fs_ms": 3.6,
-            "proc_ms": 18.7,
-            "total_ms": 46.0,
+            "cpu_ms": 16.3,
+            "json_ms": 6.9,
+            "fs_ms": 3.5,
+            "proc_ms": 17.9,
+            "total_ms": 44.7,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 492.7,
+          "teardown_ms": 466.3,
           "measured_usd": null,
           "live_price_hr": 0.0349,
           "meta": {
@@ -486,24 +486,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 14791.9,
-          "warm_exec_p50_ms": 598.0,
+          "cold_boot_ms": 14730.3,
+          "warm_exec_p50_ms": 711.1,
           "git_clone_ms": null,
-          "workload_wall_ms": 627.2,
-          "workload_inner_ms": 47.7,
+          "workload_wall_ms": 693.0,
+          "workload_inner_ms": 48.3,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 17.4,
-            "json_ms": 7.4,
-            "fs_ms": 3.9,
-            "proc_ms": 19.0,
-            "total_ms": 47.7,
+            "cpu_ms": 17.2,
+            "json_ms": 7.9,
+            "fs_ms": 3.8,
+            "proc_ms": 19.4,
+            "total_ms": 48.3,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 670.6,
+          "teardown_ms": 410.5,
           "measured_usd": null,
           "live_price_hr": 0.0349,
           "meta": {
@@ -514,19 +514,19 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 14791.9,
-          "p50": 15269.0,
-          "p95": 15698.5,
-          "max": 15746.2,
-          "mean": 15269.0
+          "min": 14730.3,
+          "p50": 14947.8,
+          "p95": 15143.6,
+          "max": 15165.4,
+          "mean": 14947.8
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 598.0,
-          "p50": 614.2,
-          "p95": 628.9,
-          "max": 630.5,
-          "mean": 614.2
+          "min": 711.1,
+          "p50": 714.9,
+          "p95": 718.2,
+          "max": 718.6,
+          "mean": 714.9
         },
         "git_clone_ms": {
           "n": 0,
@@ -538,27 +538,27 @@
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 627.2,
-          "p50": 831.1,
-          "p95": 1014.6,
-          "max": 1035.0,
-          "mean": 831.1
+          "min": 680.4,
+          "p50": 686.7,
+          "p95": 692.4,
+          "max": 693.0,
+          "mean": 686.7
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 46.0,
-          "p50": 46.9,
-          "p95": 47.6,
-          "max": 47.7,
-          "mean": 46.9
+          "min": 44.7,
+          "p50": 46.5,
+          "p95": 48.1,
+          "max": 48.3,
+          "mean": 46.5
         },
         "e2e_ms": {
           "n": 2,
-          "min": 15419.1,
-          "p50": 16100.2,
-          "p95": 16713.1,
-          "max": 16781.2,
-          "mean": 16100.2
+          "min": 15423.3,
+          "p50": 15634.5,
+          "p95": 15824.7,
+          "max": 15845.8,
+          "mean": 15634.5
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -570,11 +570,11 @@
         },
         "teardown_ms": {
           "n": 2,
-          "min": 492.7,
-          "p50": 581.6,
-          "p95": 661.7,
-          "max": 670.6,
-          "mean": 581.6
+          "min": 410.5,
+          "p50": 438.4,
+          "p95": 463.5,
+          "max": 466.3,
+          "mean": 438.4
         }
       },
       "cost": {
@@ -582,8 +582,8 @@
         "billing_unit": "second",
         "usd_per_hr_active": 0.0349,
         "usd_per_hr_50pct_idle": 0.0349,
-        "usd_per_1k_short_tasks": 0.446,
-        "usd_per_1k_ci_checks": 1.9,
+        "usd_per_1k_short_tasks": 0.436,
+        "usd_per_1k_ci_checks": 1.89,
         "measured_bench_usd": null
       }
     },
@@ -605,11 +605,11 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 15094.8,
-          "warm_exec_p50_ms": 758.1,
+          "cold_boot_ms": 15011.6,
+          "warm_exec_p50_ms": 767.2,
           "git_clone_ms": null,
-          "workload_wall_ms": 813.5,
-          "workload_inner_ms": 41.2,
+          "workload_wall_ms": 723.0,
+          "workload_inner_ms": 41.9,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
@@ -617,12 +617,12 @@
             "cpu_ms": 15.0,
             "json_ms": 6.6,
             "fs_ms": 3.2,
-            "proc_ms": 16.4,
-            "total_ms": 41.2,
+            "proc_ms": 17.0,
+            "total_ms": 41.9,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 653.0,
+          "teardown_ms": 554.1,
           "measured_usd": null,
           "live_price_hr": 0.0537,
           "meta": {
@@ -633,24 +633,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 15058.9,
-          "warm_exec_p50_ms": 745.9,
+          "cold_boot_ms": 12705.8,
+          "warm_exec_p50_ms": 750.6,
           "git_clone_ms": null,
-          "workload_wall_ms": 692.5,
-          "workload_inner_ms": 48.0,
+          "workload_wall_ms": 785.4,
+          "workload_inner_ms": 42.8,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 17.6,
-            "json_ms": 7.7,
-            "fs_ms": 3.7,
-            "proc_ms": 19.0,
-            "total_ms": 48.0,
+            "cpu_ms": 15.5,
+            "json_ms": 7.1,
+            "fs_ms": 3.3,
+            "proc_ms": 17.0,
+            "total_ms": 42.8,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 544.6,
+          "teardown_ms": 590.8,
           "measured_usd": null,
           "live_price_hr": 0.0537,
           "meta": {
@@ -661,19 +661,19 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 15058.9,
-          "p50": 15076.8,
-          "p95": 15093.0,
-          "max": 15094.8,
-          "mean": 15076.8
+          "min": 12705.8,
+          "p50": 13858.7,
+          "p95": 14896.3,
+          "max": 15011.6,
+          "mean": 13858.7
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 745.9,
-          "p50": 752.0,
-          "p95": 757.5,
-          "max": 758.1,
-          "mean": 752.0
+          "min": 750.6,
+          "p50": 758.9,
+          "p95": 766.4,
+          "max": 767.2,
+          "mean": 758.9
         },
         "git_clone_ms": {
           "n": 0,
@@ -685,27 +685,27 @@
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 692.5,
-          "p50": 753.0,
-          "p95": 807.5,
-          "max": 813.5,
-          "mean": 753.0
+          "min": 723.0,
+          "p50": 754.2,
+          "p95": 782.3,
+          "max": 785.4,
+          "mean": 754.2
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 41.2,
-          "p50": 44.6,
-          "p95": 47.7,
-          "max": 48.0,
-          "mean": 44.6
+          "min": 41.9,
+          "p50": 42.3,
+          "p95": 42.8,
+          "max": 42.8,
+          "mean": 42.3
         },
         "e2e_ms": {
           "n": 2,
-          "min": 15751.4,
-          "p50": 15829.8,
-          "p95": 15900.5,
-          "max": 15908.3,
-          "mean": 15829.8
+          "min": 13491.2,
+          "p50": 14612.9,
+          "p95": 15622.4,
+          "max": 15734.6,
+          "mean": 14612.9
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -717,11 +717,11 @@
         },
         "teardown_ms": {
           "n": 2,
-          "min": 544.6,
-          "p50": 598.8,
-          "p95": 647.6,
-          "max": 653.0,
-          "mean": 598.8
+          "min": 554.1,
+          "p50": 572.5,
+          "p95": 589.0,
+          "max": 590.8,
+          "mean": 572.5
         }
       },
       "cost": {
@@ -729,8 +729,8 @@
         "billing_unit": "second",
         "usd_per_hr_active": 0.0537,
         "usd_per_hr_50pct_idle": 0.0537,
-        "usd_per_1k_short_tasks": 0.686,
-        "usd_per_1k_ci_checks": 2.924,
+        "usd_per_1k_short_tasks": 0.656,
+        "usd_per_1k_ci_checks": 2.894,
         "measured_bench_usd": null
       }
     },
@@ -752,20 +752,20 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 4.0,
-          "warm_exec_p50_ms": 2.2,
-          "git_clone_ms": 255.4,
-          "workload_wall_ms": 62.6,
-          "workload_inner_ms": 34.2,
+          "cold_boot_ms": 1.8,
+          "warm_exec_p50_ms": 1.1,
+          "git_clone_ms": 239.9,
+          "workload_wall_ms": 74.2,
+          "workload_inner_ms": 40.3,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 4,
-            "cpu_ms": 10.6,
-            "json_ms": 4.2,
-            "fs_ms": 7.9,
-            "proc_ms": 11.4,
-            "total_ms": 34.2,
+            "cpu_ms": 13.4,
+            "json_ms": 5.5,
+            "fs_ms": 8.9,
+            "proc_ms": 12.5,
+            "total_ms": 40.3,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
@@ -780,18 +780,18 @@
           "error": null,
           "cold_boot_ms": 1.3,
           "warm_exec_p50_ms": 1.1,
-          "git_clone_ms": 223.4,
-          "workload_wall_ms": 62.9,
-          "workload_inner_ms": 33.8,
+          "git_clone_ms": 229.9,
+          "workload_wall_ms": 75.0,
+          "workload_inner_ms": 41.1,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 4,
-            "cpu_ms": 10.4,
-            "json_ms": 4.1,
-            "fs_ms": 7.9,
-            "proc_ms": 11.5,
-            "total_ms": 33.8,
+            "cpu_ms": 14.3,
+            "json_ms": 5.5,
+            "fs_ms": 9.0,
+            "proc_ms": 12.3,
+            "total_ms": 41.1,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
@@ -805,50 +805,50 @@
         "cold_boot_ms": {
           "n": 2,
           "min": 1.3,
-          "p50": 2.7,
-          "p95": 3.9,
-          "max": 4.0,
-          "mean": 2.6
+          "p50": 1.6,
+          "p95": 1.8,
+          "max": 1.8,
+          "mean": 1.6
         },
         "warm_exec_ms": {
           "n": 2,
           "min": 1.1,
-          "p50": 1.7,
-          "p95": 2.1,
-          "max": 2.2,
-          "mean": 1.7
+          "p50": 1.1,
+          "p95": 1.1,
+          "max": 1.1,
+          "mean": 1.1
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 223.4,
-          "p50": 239.4,
-          "p95": 253.8,
-          "max": 255.4,
-          "mean": 239.4
+          "min": 229.9,
+          "p50": 234.9,
+          "p95": 239.4,
+          "max": 239.9,
+          "mean": 234.9
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 62.6,
-          "p50": 62.8,
-          "p95": 62.9,
-          "max": 62.9,
-          "mean": 62.8
+          "min": 74.2,
+          "p50": 74.6,
+          "p95": 75.0,
+          "max": 75.0,
+          "mean": 74.6
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 33.8,
-          "p50": 34.0,
-          "p95": 34.2,
-          "max": 34.2,
-          "mean": 34.0
+          "min": 40.3,
+          "p50": 40.7,
+          "p95": 41.1,
+          "max": 41.1,
+          "mean": 40.7
         },
         "e2e_ms": {
           "n": 2,
-          "min": 64.2,
-          "p50": 65.4,
-          "p95": 66.5,
-          "max": 66.6,
-          "mean": 65.4
+          "min": 76.0,
+          "p50": 76.2,
+          "p95": 76.3,
+          "max": 76.3,
+          "mean": 76.2
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -1012,24 +1012,24 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 1261.0,
-          "warm_exec_p50_ms": 158.2,
-          "git_clone_ms": 317.6,
-          "workload_wall_ms": 434.8,
-          "workload_inner_ms": 45.1,
+          "cold_boot_ms": 1215.7,
+          "warm_exec_p50_ms": 143.0,
+          "git_clone_ms": 581.3,
+          "workload_wall_ms": 245.3,
+          "workload_inner_ms": 44.3,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 14.2,
-            "json_ms": 7.4,
-            "fs_ms": 5.4,
-            "proc_ms": 18.0,
-            "total_ms": 45.1,
+            "cpu_ms": 14.0,
+            "json_ms": 7.1,
+            "fs_ms": 5.3,
+            "proc_ms": 17.9,
+            "total_ms": 44.3,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 160.2,
+          "teardown_ms": 161.0,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -1038,24 +1038,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 640.2,
-          "warm_exec_p50_ms": 160.8,
-          "git_clone_ms": 397.0,
-          "workload_wall_ms": 275.9,
-          "workload_inner_ms": 45.1,
+          "cold_boot_ms": 622.5,
+          "warm_exec_p50_ms": 146.8,
+          "git_clone_ms": 459.1,
+          "workload_wall_ms": 253.0,
+          "workload_inner_ms": 45.6,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 14.1,
-            "json_ms": 7.9,
-            "fs_ms": 5.3,
-            "proc_ms": 17.8,
-            "total_ms": 45.1,
+            "cpu_ms": 14.4,
+            "json_ms": 7.6,
+            "fs_ms": 5.5,
+            "proc_ms": 18.2,
+            "total_ms": 45.6,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 163.9,
+          "teardown_ms": 161.6,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -1064,51 +1064,51 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 640.2,
-          "p50": 950.6,
-          "p95": 1230.0,
-          "max": 1261.0,
-          "mean": 950.6
+          "min": 622.5,
+          "p50": 919.1,
+          "p95": 1186.0,
+          "max": 1215.7,
+          "mean": 919.1
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 158.2,
-          "p50": 159.5,
-          "p95": 160.7,
-          "max": 160.8,
-          "mean": 159.5
+          "min": 143.0,
+          "p50": 144.9,
+          "p95": 146.6,
+          "max": 146.8,
+          "mean": 144.9
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 317.6,
-          "p50": 357.3,
-          "p95": 393.0,
-          "max": 397.0,
-          "mean": 357.3
+          "min": 459.1,
+          "p50": 520.2,
+          "p95": 575.2,
+          "max": 581.3,
+          "mean": 520.2
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 275.9,
-          "p50": 355.4,
-          "p95": 426.9,
-          "max": 434.8,
-          "mean": 355.4
+          "min": 245.3,
+          "p50": 249.2,
+          "p95": 252.6,
+          "max": 253.0,
+          "mean": 249.2
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 45.1,
-          "p50": 45.1,
-          "p95": 45.1,
-          "max": 45.1,
-          "mean": 45.1
+          "min": 44.3,
+          "p50": 45.0,
+          "p95": 45.5,
+          "max": 45.6,
+          "mean": 45.0
         },
         "e2e_ms": {
           "n": 2,
-          "min": 916.1,
-          "p50": 1306.0,
-          "p95": 1656.8,
-          "max": 1695.8,
-          "mean": 1306.0
+          "min": 875.5,
+          "p50": 1168.2,
+          "p95": 1431.7,
+          "max": 1461.0,
+          "mean": 1168.2
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -1120,11 +1120,11 @@
         },
         "teardown_ms": {
           "n": 2,
-          "min": 160.2,
-          "p50": 162.1,
-          "p95": 163.7,
-          "max": 163.9,
-          "mean": 162.1
+          "min": 161.0,
+          "p50": 161.3,
+          "p95": 161.6,
+          "max": 161.6,
+          "mean": 161.3
         }
       },
       "cost": {
@@ -1181,24 +1181,24 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 8584.0,
-          "warm_exec_p50_ms": 158.5,
-          "git_clone_ms": 440.9,
-          "workload_wall_ms": 300.8,
-          "workload_inner_ms": 71.1,
+          "cold_boot_ms": 1100.0,
+          "warm_exec_p50_ms": 118.2,
+          "git_clone_ms": 357.7,
+          "workload_wall_ms": 243.8,
+          "workload_inner_ms": 68.0,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 18,
-            "cpu_ms": 14.7,
-            "json_ms": 6.6,
-            "fs_ms": 14.9,
-            "proc_ms": 34.9,
-            "total_ms": 71.1,
+            "cpu_ms": 21.1,
+            "json_ms": 8.6,
+            "fs_ms": 13.1,
+            "proc_ms": 25.2,
+            "total_ms": 68.0,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 52.5,
+          "teardown_ms": 58.0,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -1207,24 +1207,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 719.1,
-          "warm_exec_p50_ms": 123.5,
-          "git_clone_ms": 371.6,
-          "workload_wall_ms": 272.5,
-          "workload_inner_ms": 71.2,
+          "cold_boot_ms": 976.5,
+          "warm_exec_p50_ms": 106.3,
+          "git_clone_ms": 556.0,
+          "workload_wall_ms": 336.0,
+          "workload_inner_ms": 130.3,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 18,
-            "cpu_ms": 14.2,
-            "json_ms": 6.8,
-            "fs_ms": 17.7,
-            "proc_ms": 32.5,
-            "total_ms": 71.2,
+            "cpu_ms": 18.2,
+            "json_ms": 9.1,
+            "fs_ms": 57.9,
+            "proc_ms": 45.0,
+            "total_ms": 130.3,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 48.4,
+          "teardown_ms": 83.8,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -1233,51 +1233,51 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 719.1,
-          "p50": 4651.6,
-          "p95": 8190.8,
-          "max": 8584.0,
-          "mean": 4651.6
+          "min": 976.5,
+          "p50": 1038.2,
+          "p95": 1093.8,
+          "max": 1100.0,
+          "mean": 1038.2
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 123.5,
-          "p50": 141.0,
-          "p95": 156.8,
-          "max": 158.5,
-          "mean": 141.0
+          "min": 106.3,
+          "p50": 112.2,
+          "p95": 117.6,
+          "max": 118.2,
+          "mean": 112.2
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 371.6,
-          "p50": 406.2,
-          "p95": 437.4,
-          "max": 440.9,
-          "mean": 406.2
+          "min": 357.7,
+          "p50": 456.9,
+          "p95": 546.1,
+          "max": 556.0,
+          "mean": 456.9
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 272.5,
-          "p50": 286.6,
-          "p95": 299.4,
-          "max": 300.8,
-          "mean": 286.6
+          "min": 243.8,
+          "p50": 289.9,
+          "p95": 331.4,
+          "max": 336.0,
+          "mean": 289.9
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 71.1,
-          "p50": 71.2,
-          "p95": 71.2,
-          "max": 71.2,
-          "mean": 71.2
+          "min": 68.0,
+          "p50": 99.2,
+          "p95": 127.2,
+          "max": 130.3,
+          "mean": 99.2
         },
         "e2e_ms": {
           "n": 2,
-          "min": 991.6,
-          "p50": 4938.2,
-          "p95": 8490.1,
-          "max": 8884.8,
-          "mean": 4938.2
+          "min": 1312.5,
+          "p50": 1328.2,
+          "p95": 1342.2,
+          "max": 1343.8,
+          "mean": 1328.2
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -1289,11 +1289,11 @@
         },
         "teardown_ms": {
           "n": 2,
-          "min": 48.4,
-          "p50": 50.5,
-          "p95": 52.3,
-          "max": 52.5,
-          "mean": 50.5
+          "min": 58.0,
+          "p50": 70.9,
+          "p95": 82.5,
+          "max": 83.8,
+          "mean": 70.9
         }
       },
       "cost": {
@@ -1301,8 +1301,8 @@
         "billing_unit": "second",
         "usd_per_hr_active": 0.238,
         "usd_per_hr_50pct_idle": 0.238,
-        "usd_per_1k_short_tasks": 2.314,
-        "usd_per_1k_ci_checks": 12.231,
+        "usd_per_1k_short_tasks": 2.116,
+        "usd_per_1k_ci_checks": 12.032,
         "measured_bench_usd": null
       }
     },
@@ -1324,24 +1324,24 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 3627.6,
-          "warm_exec_p50_ms": 207.3,
+          "cold_boot_ms": 3148.8,
+          "warm_exec_p50_ms": 202.2,
           "git_clone_ms": null,
-          "workload_wall_ms": 576.3,
-          "workload_inner_ms": 78.6,
+          "workload_wall_ms": 610.6,
+          "workload_inner_ms": 79.6,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 23.7,
-            "json_ms": 10.9,
+            "cpu_ms": 24.3,
+            "json_ms": 9.8,
             "fs_ms": 24.4,
-            "proc_ms": 19.6,
-            "total_ms": 78.6,
+            "proc_ms": 21.1,
+            "total_ms": 79.6,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 1099.2,
+          "teardown_ms": 1271.6,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -1350,24 +1350,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 1869.9,
-          "warm_exec_p50_ms": 194.7,
+          "cold_boot_ms": 3280.0,
+          "warm_exec_p50_ms": 200.0,
           "git_clone_ms": null,
-          "workload_wall_ms": 432.5,
-          "workload_inner_ms": 47.7,
+          "workload_wall_ms": 620.6,
+          "workload_inner_ms": 74.3,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 14.7,
-            "json_ms": 6.6,
-            "fs_ms": 14.2,
-            "proc_ms": 12.2,
-            "total_ms": 47.7,
+            "cpu_ms": 33.2,
+            "json_ms": 10.6,
+            "fs_ms": 15.8,
+            "proc_ms": 14.7,
+            "total_ms": 74.3,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 670.7,
+          "teardown_ms": 1990.8,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -1376,19 +1376,19 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 1869.9,
-          "p50": 2748.8,
-          "p95": 3539.7,
-          "max": 3627.6,
-          "mean": 2748.8
+          "min": 3148.8,
+          "p50": 3214.4,
+          "p95": 3273.4,
+          "max": 3280.0,
+          "mean": 3214.4
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 194.7,
-          "p50": 201.0,
-          "p95": 206.7,
-          "max": 207.3,
-          "mean": 201.0
+          "min": 200.0,
+          "p50": 201.1,
+          "p95": 202.1,
+          "max": 202.2,
+          "mean": 201.1
         },
         "git_clone_ms": {
           "n": 0,
@@ -1400,27 +1400,27 @@
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 432.5,
-          "p50": 504.4,
-          "p95": 569.1,
-          "max": 576.3,
-          "mean": 504.4
+          "min": 610.6,
+          "p50": 615.6,
+          "p95": 620.1,
+          "max": 620.6,
+          "mean": 615.6
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 47.7,
-          "p50": 63.1,
-          "p95": 77.1,
-          "max": 78.6,
-          "mean": 63.1
+          "min": 74.3,
+          "p50": 76.9,
+          "p95": 79.3,
+          "max": 79.6,
+          "mean": 76.9
         },
         "e2e_ms": {
           "n": 2,
-          "min": 2302.4,
-          "p50": 3253.1,
-          "p95": 4108.8,
-          "max": 4203.9,
-          "mean": 3253.1
+          "min": 3759.4,
+          "p50": 3830.0,
+          "p95": 3893.5,
+          "max": 3900.6,
+          "mean": 3830.0
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -1432,11 +1432,11 @@
         },
         "teardown_ms": {
           "n": 2,
-          "min": 670.7,
-          "p50": 885.0,
-          "p95": 1077.8,
-          "max": 1099.2,
-          "mean": 885.0
+          "min": 1271.6,
+          "p50": 1631.2,
+          "p95": 1954.8,
+          "max": 1990.8,
+          "mean": 1631.2
         }
       },
       "cost": {
@@ -1444,8 +1444,8 @@
         "billing_unit": "second",
         "usd_per_hr_active": 0.035,
         "usd_per_hr_50pct_idle": 0.035,
-        "usd_per_1k_short_tasks": 0.321,
-        "usd_per_1k_ci_checks": 1.779,
+        "usd_per_1k_short_tasks": 0.331,
+        "usd_per_1k_ci_checks": 1.789,
         "measured_bench_usd": null
       }
     },
@@ -1459,13 +1459,109 @@
       "free_hours": 1208.0,
       "free_cadence": "one time",
       "signup_url": "https://blaxel.ai",
-      "status": "unconfigured",
-      "missing_env": [
-        "BLAXEL_API_KEY",
-        "BLAXEL_WORKSPACE"
+      "status": "error",
+      "ok_rounds": 0,
+      "total_rounds": 2,
+      "rounds": [
+        {
+          "round_index": 1,
+          "ok": false,
+          "error": "RuntimeError: POST https://sbx-sb-202612081322-0188-r1-36332-dlbieq.us-pdx-1.bl.run/process HTTP 403: {\"error\":{\"action\":\"Stop and report to the user. Credential valid but has no role here. Only a workspace admin can grant access.\",\"code\":\"FORBIDDEN\",\"dispatch_state\":\"not_dispatched\",\"do_not\":\"Do not retry, do not swap credentials, do not try other workspaces.\",\"docs_url\":\"https://docs.blaxel.ai/Sec",
+          "cold_boot_ms": null,
+          "warm_exec_p50_ms": null,
+          "git_clone_ms": null,
+          "workload_wall_ms": null,
+          "workload_inner_ms": null,
+          "workload_detail": null,
+          "suspend_resume_ms": null,
+          "teardown_ms": 158.6,
+          "measured_usd": null,
+          "live_price_hr": null,
+          "meta": {}
+        },
+        {
+          "round_index": 2,
+          "ok": false,
+          "error": "RuntimeError: POST https://sbx-sb-202612081322-0188-r2-36333-dlbieq.us-pdx-1.bl.run/process HTTP 403: {\"error\":{\"action\":\"Stop and report to the user. Credential valid but has no role here. Only a workspace admin can grant access.\",\"code\":\"FORBIDDEN\",\"dispatch_state\":\"not_dispatched\",\"do_not\":\"Do not retry, do not swap credentials, do not try other workspaces.\",\"docs_url\":\"https://docs.blaxel.ai/Sec",
+          "cold_boot_ms": null,
+          "warm_exec_p50_ms": null,
+          "git_clone_ms": null,
+          "workload_wall_ms": null,
+          "workload_inner_ms": null,
+          "workload_detail": null,
+          "suspend_resume_ms": null,
+          "teardown_ms": 172.3,
+          "measured_usd": null,
+          "live_price_hr": null,
+          "meta": {}
+        }
       ],
-      "rounds": [],
-      "metrics": {},
+      "metrics": {
+        "cold_boot_ms": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null,
+          "mean": null
+        },
+        "warm_exec_ms": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null,
+          "mean": null
+        },
+        "git_clone_ms": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null,
+          "mean": null
+        },
+        "workload_wall_ms": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null,
+          "mean": null
+        },
+        "workload_inner_ms": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null,
+          "mean": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null,
+          "mean": null
+        },
+        "suspend_resume_ms": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null,
+          "mean": null
+        },
+        "teardown_ms": {
+          "n": 0,
+          "min": null,
+          "p50": null,
+          "p95": null,
+          "max": null,
+          "mean": null
+        }
+      },
       "cost": {
         "basis": "list-rate",
         "billing_unit": "second",
@@ -1546,24 +1642,24 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 1440.0,
-          "warm_exec_p50_ms": 89.5,
-          "git_clone_ms": 529.9,
-          "workload_wall_ms": 319.6,
-          "workload_inner_ms": 52.8,
+          "cold_boot_ms": 16155.6,
+          "warm_exec_p50_ms": 100.0,
+          "git_clone_ms": 512.6,
+          "workload_wall_ms": 387.8,
+          "workload_inner_ms": 52.1,
           "workload_detail": {
             "engine": "python3",
             "arch": "aarch64",
             "cpus": 64,
-            "cpu_ms": 18.8,
-            "json_ms": 6.6,
-            "fs_ms": 12.9,
-            "proc_ms": 14.5,
-            "total_ms": 52.8,
+            "cpu_ms": 18.6,
+            "json_ms": 6.4,
+            "fs_ms": 13.5,
+            "proc_ms": 13.5,
+            "total_ms": 52.1,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 155.2,
+          "teardown_ms": 162.6,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -1572,24 +1668,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 62751.7,
-          "warm_exec_p50_ms": 98.3,
-          "git_clone_ms": 551.1,
-          "workload_wall_ms": 327.3,
-          "workload_inner_ms": 51.0,
+          "cold_boot_ms": 13926.4,
+          "warm_exec_p50_ms": 100.3,
+          "git_clone_ms": 378.6,
+          "workload_wall_ms": 287.0,
+          "workload_inner_ms": 49.2,
           "workload_detail": {
             "engine": "python3",
             "arch": "aarch64",
             "cpus": 64,
-            "cpu_ms": 19.2,
+            "cpu_ms": 19.6,
             "json_ms": 6.0,
-            "fs_ms": 12.9,
-            "proc_ms": 13.0,
-            "total_ms": 51.0,
+            "fs_ms": 11.0,
+            "proc_ms": 12.6,
+            "total_ms": 49.2,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 216.6,
+          "teardown_ms": 289.3,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -1598,51 +1694,51 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 1440.0,
-          "p50": 32095.8,
-          "p95": 59686.1,
-          "max": 62751.7,
-          "mean": 32095.8
+          "min": 13926.4,
+          "p50": 15041.0,
+          "p95": 16044.1,
+          "max": 16155.6,
+          "mean": 15041.0
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 89.5,
-          "p50": 93.9,
-          "p95": 97.9,
-          "max": 98.3,
-          "mean": 93.9
+          "min": 100.0,
+          "p50": 100.2,
+          "p95": 100.3,
+          "max": 100.3,
+          "mean": 100.2
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 529.9,
-          "p50": 540.5,
-          "p95": 550.0,
-          "max": 551.1,
-          "mean": 540.5
+          "min": 378.6,
+          "p50": 445.6,
+          "p95": 505.9,
+          "max": 512.6,
+          "mean": 445.6
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 319.6,
-          "p50": 323.5,
-          "p95": 326.9,
-          "max": 327.3,
-          "mean": 323.5
+          "min": 287.0,
+          "p50": 337.4,
+          "p95": 382.8,
+          "max": 387.8,
+          "mean": 337.4
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 51.0,
-          "p50": 51.9,
-          "p95": 52.7,
-          "max": 52.8,
-          "mean": 51.9
+          "min": 49.2,
+          "p50": 50.7,
+          "p95": 52.0,
+          "max": 52.1,
+          "mean": 50.7
         },
         "e2e_ms": {
           "n": 2,
-          "min": 1759.6,
-          "p50": 32419.3,
-          "p95": 60013.0,
-          "max": 63079.0,
-          "mean": 32419.3
+          "min": 14213.4,
+          "p50": 15378.4,
+          "p95": 16426.9,
+          "max": 16543.4,
+          "mean": 15378.4
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -1654,11 +1750,11 @@
         },
         "teardown_ms": {
           "n": 2,
-          "min": 155.2,
-          "p50": 185.9,
-          "p95": 213.5,
-          "max": 216.6,
-          "mean": 185.9
+          "min": 162.6,
+          "p50": 225.9,
+          "p95": 283.0,
+          "max": 289.3,
+          "mean": 225.9
         }
       },
       "cost": {
@@ -1666,8 +1762,8 @@
         "billing_unit": "second",
         "usd_per_hr_active": 0.2,
         "usd_per_hr_50pct_idle": 0.1,
-        "usd_per_1k_short_tasks": 3.5,
-        "usd_per_1k_ci_checks": 11.833,
+        "usd_per_1k_short_tasks": 2.556,
+        "usd_per_1k_ci_checks": 10.889,
         "measured_bench_usd": null
       }
     },
