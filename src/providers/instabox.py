@@ -5,6 +5,7 @@ import json
 import time
 import urllib.error
 import urllib.request
+import uuid
 from typing import Any
 
 from src.providers.base import ExecResult, SandboxProvider
@@ -15,19 +16,31 @@ BASE_URL = "https://api.instabox.sh"
 class InstaBoxProvider(SandboxProvider):
     provider_id = "instabox"
 
-    def _req(self, method: str, path: str, body: dict | None = None, timeout: int = 120) -> tuple[int, dict]:
+    def _req(
+        self,
+        method: str,
+        path: str,
+        body: dict | None = None,
+        timeout: int = 120,
+        extra_headers: dict[str, str] | None = None,
+    ) -> tuple[int, dict]:
         key = self.env["INSTABOX_API_KEY"]
         data = json.dumps(body).encode("utf-8") if body is not None else None
+        headers = {
+            "X-API-Key": key,
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+            "User-Agent": "ejc3-sandbox-bench/1.0",
+        }
+        if method in {"POST", "PUT", "PATCH", "DELETE"}:
+            headers["Idempotency-Key"] = f"sb-{uuid.uuid4().hex}"
+        if extra_headers:
+            headers.update(extra_headers)
         req = urllib.request.Request(
             f"{BASE_URL}{path}",
             data=data,
             method=method,
-            headers={
-                "X-API-Key": key,
-                "Content-Type": "application/json",
-                "Accept": "application/json",
-                "User-Agent": "ejc3-sandbox-bench/1.0",
-            },
+            headers=headers,
         )
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -67,9 +80,9 @@ class InstaBoxProvider(SandboxProvider):
                 _, m = self._req("POST", "/v1/machines", payload, timeout=60)
             else:
                 raise
-        mid = m["id"]
+        mid = m.get("machineId") or (m.get("machine") or {}).get("id") or m["id"]
         self._wait_state(mid, {"running"}, timeout_s=180)
-        return {"id": mid, "spec": m.get("spec") or {}}
+        return {"id": mid, "spec": (m.get("machine") or m).get("spec") or {}}
 
     def exec(self, handle: dict[str, Any], cmd: str, timeout_s: int = 120) -> ExecResult:
         _, res = self._req(
@@ -108,4 +121,5 @@ class InstaBoxProvider(SandboxProvider):
         return (None, None, None)
 
     def destroy(self, handle: dict[str, Any]) -> None:
-        self._req("DELETE", f"/v1/machines/{handle['id']}", timeout=60)
+        mid = handle["id"]
+        self._req("DELETE", f"/v1/machines/{mid}", timeout=60, extra_headers={"X-Confirm-Delete": mid})
