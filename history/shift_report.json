@@ -1,13 +1,11 @@
 {
   "date": "2026-12-08",
-  "has_shifts": true,
+  "has_shifts": false,
   "fastest_live": "Vercel Sandbox",
   "cheapest_live": "InstaBox",
   "slow_outliers": [
-    "`InstaBox` (cold boot 28.5x slower, E2E 20.5x slower)"
+    "`AWS EC2 Spot (us-east-2)` (cold boot 14.5x slower)",
+    "`AWS EC2 Spot (us-west-1)` (cold boot 12.7x slower)"
   ],
-  "shifts": [
-    "**FAILED**: `AWS EC2 Spot (us-east-2)` failed all rounds (AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-east-2:928413605543:instance/i-0cd45bc72614b2cb1 because no identity-based policy allows the ssm:SendCommand action)",
-    "**FAILED**: `AWS EC2 Spot (us-west-1)` failed all rounds (AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-west-1:928413605543:instance/i-00bd39b37d8fe84b0 because no identity-based policy allows the ssm:SendCommand action)"
-  ]
+  "shifts": []
 }

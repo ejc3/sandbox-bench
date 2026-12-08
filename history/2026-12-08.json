@@ -1,7 +1,7 @@
 {
   "schema": "sandbox-bench.v1",
-  "run_id": "202612080933-89d2",
-  "generated_at": "2026-12-08T09:33:04Z",
+  "run_id": "202612080952-275d",
+  "generated_at": "2026-12-08T09:52:51Z",
   "date": "2026-12-08",
   "rounds": 2,
   "catalog_source": "Camilo Corzo (@Jccorzot) Nov 29, 2026 Sandbox Providers Rankings",
@@ -25,24 +25,24 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 6197.0,
-          "warm_exec_p50_ms": 2055.9,
-          "git_clone_ms": 2487.8,
-          "workload_wall_ms": 2210.5,
-          "workload_inner_ms": 35.6,
+          "cold_boot_ms": 5890.3,
+          "warm_exec_p50_ms": 2044.2,
+          "git_clone_ms": 2458.4,
+          "workload_wall_ms": 1879.6,
+          "workload_inner_ms": 30.7,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 14.4,
-            "json_ms": 7.2,
-            "fs_ms": 6.8,
-            "proc_ms": 7.3,
-            "total_ms": 35.6,
+            "cpu_ms": 14.2,
+            "json_ms": 4.3,
+            "fs_ms": 5.3,
+            "proc_ms": 6.8,
+            "total_ms": 30.7,
             "digest": "fb36352dff0e"
           },
-          "suspend_resume_ms": 6144.2,
-          "teardown_ms": 263.1,
+          "suspend_resume_ms": 27249.1,
+          "teardown_ms": 184.2,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -51,24 +51,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 33530.9,
-          "warm_exec_p50_ms": 2003.1,
-          "git_clone_ms": 2548.6,
-          "workload_wall_ms": 2107.0,
-          "workload_inner_ms": 23.6,
+          "cold_boot_ms": 5658.1,
+          "warm_exec_p50_ms": 1915.1,
+          "git_clone_ms": 2428.6,
+          "workload_wall_ms": 1986.2,
+          "workload_inner_ms": 34.0,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 11.1,
-            "json_ms": 4.1,
-            "fs_ms": 3.7,
-            "proc_ms": 4.7,
-            "total_ms": 23.6,
+            "cpu_ms": 14.2,
+            "json_ms": 6.9,
+            "fs_ms": 6.2,
+            "proc_ms": 6.6,
+            "total_ms": 34.0,
             "digest": "fb36352dff0e"
           },
-          "suspend_resume_ms": 20293.8,
-          "teardown_ms": 15743.1,
+          "suspend_resume_ms": 28158.2,
+          "teardown_ms": 184.1,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -77,67 +77,67 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 6197.0,
-          "p50": 19864.0,
-          "p95": 32164.2,
-          "max": 33530.9,
-          "mean": 19864.0
+          "min": 5658.1,
+          "p50": 5774.2,
+          "p95": 5878.7,
+          "max": 5890.3,
+          "mean": 5774.2
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 2003.1,
-          "p50": 2029.5,
-          "p95": 2053.3,
-          "max": 2055.9,
-          "mean": 2029.5
+          "min": 1915.1,
+          "p50": 1979.7,
+          "p95": 2037.7,
+          "max": 2044.2,
+          "mean": 1979.7
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 2487.8,
-          "p50": 2518.2,
-          "p95": 2545.6,
-          "max": 2548.6,
-          "mean": 2518.2
+          "min": 2428.6,
+          "p50": 2443.5,
+          "p95": 2456.9,
+          "max": 2458.4,
+          "mean": 2443.5
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 2107.0,
-          "p50": 2158.8,
-          "p95": 2205.3,
-          "max": 2210.5,
-          "mean": 2158.8
+          "min": 1879.6,
+          "p50": 1932.9,
+          "p95": 1980.9,
+          "max": 1986.2,
+          "mean": 1932.9
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 23.6,
-          "p50": 29.6,
-          "p95": 35.0,
-          "max": 35.6,
-          "mean": 29.6
+          "min": 30.7,
+          "p50": 32.4,
+          "p95": 33.8,
+          "max": 34.0,
+          "mean": 32.4
         },
         "e2e_ms": {
           "n": 2,
-          "min": 8407.5,
-          "p50": 22022.7,
-          "p95": 34276.4,
-          "max": 35637.9,
-          "mean": 22022.7
+          "min": 7644.3,
+          "p50": 7707.1,
+          "p95": 7763.6,
+          "max": 7769.9,
+          "mean": 7707.1
         },
         "suspend_resume_ms": {
           "n": 2,
-          "min": 6144.2,
-          "p50": 13219.0,
-          "p95": 19586.3,
-          "max": 20293.8,
-          "mean": 13219.0
+          "min": 27249.1,
+          "p50": 27703.7,
+          "p95": 28112.7,
+          "max": 28158.2,
+          "mean": 27703.7
         },
         "teardown_ms": {
           "n": 2,
-          "min": 263.1,
-          "p50": 8003.1,
-          "p95": 14969.1,
-          "max": 15743.1,
-          "mean": 8003.1
+          "min": 184.1,
+          "p50": 184.1,
+          "p95": 184.2,
+          "max": 184.2,
+          "mean": 184.1
         }
       },
       "cost": {
@@ -145,8 +145,8 @@
         "billing_unit": "second",
         "usd_per_hr_active": 0.017,
         "usd_per_hr_50pct_idle": 0.017,
-        "usd_per_1k_short_tasks": 0.236,
-        "usd_per_1k_ci_checks": 0.944,
+        "usd_per_1k_short_tasks": 0.17,
+        "usd_per_1k_ci_checks": 0.878,
         "measured_bench_usd": null
       }
     },
@@ -168,24 +168,24 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 491.7,
-          "warm_exec_p50_ms": 281.2,
-          "git_clone_ms": 288.9,
-          "workload_wall_ms": 346.1,
-          "workload_inner_ms": 49.2,
+          "cold_boot_ms": 1196.1,
+          "warm_exec_p50_ms": 480.8,
+          "git_clone_ms": 375.6,
+          "workload_wall_ms": 552.1,
+          "workload_inner_ms": 76.6,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 19.9,
-            "json_ms": 7.2,
-            "fs_ms": 6.6,
-            "proc_ms": 15.5,
-            "total_ms": 49.2,
+            "cpu_ms": 34.4,
+            "json_ms": 9.5,
+            "fs_ms": 8.9,
+            "proc_ms": 23.8,
+            "total_ms": 76.6,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 96.6,
+          "teardown_ms": 146.6,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -194,24 +194,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 902.6,
-          "warm_exec_p50_ms": 223.6,
-          "git_clone_ms": 365.7,
-          "workload_wall_ms": 410.4,
-          "workload_inner_ms": 50.3,
+          "cold_boot_ms": 828.4,
+          "warm_exec_p50_ms": 387.3,
+          "git_clone_ms": 412.1,
+          "workload_wall_ms": 562.4,
+          "workload_inner_ms": 56.1,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
             "cpu_ms": 19.6,
-            "json_ms": 6.4,
-            "fs_ms": 6.6,
-            "proc_ms": 17.8,
-            "total_ms": 50.3,
+            "json_ms": 7.6,
+            "fs_ms": 6.8,
+            "proc_ms": 22.0,
+            "total_ms": 56.1,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 99.5,
+          "teardown_ms": 148.1,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -220,51 +220,51 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 491.7,
-          "p50": 697.1,
-          "p95": 882.1,
-          "max": 902.6,
-          "mean": 697.1
+          "min": 828.4,
+          "p50": 1012.2,
+          "p95": 1177.7,
+          "max": 1196.1,
+          "mean": 1012.2
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 223.6,
-          "p50": 252.4,
-          "p95": 278.3,
-          "max": 281.2,
-          "mean": 252.4
+          "min": 387.3,
+          "p50": 434.1,
+          "p95": 476.1,
+          "max": 480.8,
+          "mean": 434.1
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 288.9,
-          "p50": 327.3,
-          "p95": 361.9,
-          "max": 365.7,
-          "mean": 327.3
+          "min": 375.6,
+          "p50": 393.9,
+          "p95": 410.3,
+          "max": 412.1,
+          "mean": 393.9
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 346.1,
-          "p50": 378.2,
-          "p95": 407.2,
-          "max": 410.4,
-          "mean": 378.2
+          "min": 552.1,
+          "p50": 557.2,
+          "p95": 561.9,
+          "max": 562.4,
+          "mean": 557.2
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 49.2,
-          "p50": 49.8,
-          "p95": 50.2,
-          "max": 50.3,
-          "mean": 49.8
+          "min": 56.1,
+          "p50": 66.3,
+          "p95": 75.6,
+          "max": 76.6,
+          "mean": 66.3
         },
         "e2e_ms": {
           "n": 2,
-          "min": 837.8,
-          "p50": 1075.4,
-          "p95": 1289.2,
-          "max": 1313.0,
-          "mean": 1075.4
+          "min": 1390.8,
+          "p50": 1569.5,
+          "p95": 1730.3,
+          "max": 1748.2,
+          "mean": 1569.5
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -276,11 +276,11 @@
         },
         "teardown_ms": {
           "n": 2,
-          "min": 96.6,
-          "p50": 98.0,
-          "p95": 99.4,
-          "max": 99.5,
-          "mean": 98.0
+          "min": 146.6,
+          "p50": 147.3,
+          "p95": 148.0,
+          "max": 148.1,
+          "mean": 147.3
         }
       },
       "cost": {
@@ -288,8 +288,8 @@
         "billing_unit": "second",
         "usd_per_hr_active": 0.341,
         "usd_per_hr_50pct_idle": 0.213,
-        "usd_per_1k_short_tasks": 2.936,
-        "usd_per_1k_ci_checks": 17.145,
+        "usd_per_1k_short_tasks": 3.031,
+        "usd_per_1k_ci_checks": 17.239,
         "measured_bench_usd": null
       }
     },
@@ -311,25 +311,25 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 2131.7,
-          "warm_exec_p50_ms": 190.1,
+          "cold_boot_ms": 2230.5,
+          "warm_exec_p50_ms": 145.6,
           "git_clone_ms": null,
-          "workload_wall_ms": 266.5,
-          "workload_inner_ms": 96.6,
+          "workload_wall_ms": 291.1,
+          "workload_inner_ms": 91.9,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 34.2,
-            "json_ms": 11.4,
-            "fs_ms": 19.0,
-            "proc_ms": 32.0,
-            "total_ms": 96.6,
+            "cpu_ms": 33.5,
+            "json_ms": 11.5,
+            "fs_ms": 14.3,
+            "proc_ms": 32.6,
+            "total_ms": 91.9,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
           "teardown_ms": 0.0,
-          "measured_usd": 1.4295861924999999e-05,
+          "measured_usd": 1.41979450625e-05,
           "live_price_hr": 0.1762503525,
           "meta": {
             "cost_basis": "billed"
@@ -339,25 +339,25 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 2252.3,
-          "warm_exec_p50_ms": 115.3,
+          "cold_boot_ms": 2096.6,
+          "warm_exec_p50_ms": 121.3,
           "git_clone_ms": null,
-          "workload_wall_ms": 271.7,
-          "workload_inner_ms": 93.5,
+          "workload_wall_ms": 302.4,
+          "workload_inner_ms": 94.1,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 34.2,
-            "json_ms": 11.8,
-            "fs_ms": 14.8,
-            "proc_ms": 32.7,
-            "total_ms": 93.5,
+            "cpu_ms": 34.5,
+            "json_ms": 11.6,
+            "fs_ms": 14.5,
+            "proc_ms": 33.6,
+            "total_ms": 94.1,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
           "teardown_ms": 0.0,
-          "measured_usd": 1.463857094375e-05,
+          "measured_usd": 1.493232153125e-05,
           "live_price_hr": 0.1762503525,
           "meta": {
             "cost_basis": "billed"
@@ -367,19 +367,19 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 2131.7,
-          "p50": 2192.0,
-          "p95": 2246.3,
-          "max": 2252.3,
-          "mean": 2192.0
+          "min": 2096.6,
+          "p50": 2163.6,
+          "p95": 2223.8,
+          "max": 2230.5,
+          "mean": 2163.6
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 115.3,
-          "p50": 152.7,
-          "p95": 186.4,
-          "max": 190.1,
-          "mean": 152.7
+          "min": 121.3,
+          "p50": 133.4,
+          "p95": 144.4,
+          "max": 145.6,
+          "mean": 133.4
         },
         "git_clone_ms": {
           "n": 0,
@@ -391,27 +391,27 @@
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 266.5,
-          "p50": 269.1,
-          "p95": 271.4,
-          "max": 271.7,
-          "mean": 269.1
+          "min": 291.1,
+          "p50": 296.8,
+          "p95": 301.8,
+          "max": 302.4,
+          "mean": 296.8
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 93.5,
-          "p50": 95.0,
-          "p95": 96.4,
-          "max": 96.6,
-          "mean": 95.0
+          "min": 91.9,
+          "p50": 93.0,
+          "p95": 94.0,
+          "max": 94.1,
+          "mean": 93.0
         },
         "e2e_ms": {
           "n": 2,
-          "min": 2398.2,
-          "p50": 2461.1,
-          "p95": 2517.7,
-          "max": 2524.0,
-          "mean": 2461.1
+          "min": 2399.0,
+          "p50": 2460.3,
+          "p95": 2515.5,
+          "max": 2521.6,
+          "mean": 2460.3
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -450,59 +450,83 @@
       "free_hours": 0,
       "free_cadence": null,
       "signup_url": "https://aws.amazon.com/ec2/spot/",
-      "status": "error",
-      "ok_rounds": 0,
+      "status": "ok",
+      "ok_rounds": 2,
       "total_rounds": 2,
       "rounds": [
         {
           "round_index": 1,
-          "ok": false,
-          "error": "AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-east-2:928413605543:instance/i-0cd45bc72614b2cb1 because no identity-based policy allows the ssm:SendCommand action",
-          "cold_boot_ms": null,
-          "warm_exec_p50_ms": null,
+          "ok": true,
+          "error": null,
+          "cold_boot_ms": 14803.5,
+          "warm_exec_p50_ms": 691.6,
           "git_clone_ms": null,
-          "workload_wall_ms": null,
-          "workload_inner_ms": null,
-          "workload_detail": null,
+          "workload_wall_ms": 703.5,
+          "workload_inner_ms": 42.3,
+          "workload_detail": {
+            "engine": "python3",
+            "arch": "x86_64",
+            "cpus": 2,
+            "cpu_ms": 15.0,
+            "json_ms": 6.8,
+            "fs_ms": 3.3,
+            "proc_ms": 17.2,
+            "total_ms": 42.3,
+            "digest": "fb36352dff0e"
+          },
           "suspend_resume_ms": null,
-          "teardown_ms": 535.5,
+          "teardown_ms": 495.7,
           "measured_usd": null,
-          "live_price_hr": null,
-          "meta": {}
+          "live_price_hr": 0.035,
+          "meta": {
+            "cost_basis": "live-spot"
+          }
         },
         {
           "round_index": 2,
-          "ok": false,
-          "error": "AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-east-2:928413605543:instance/i-0ef7c67cf606eec51 because no identity-based policy allows the ssm:SendCommand action",
-          "cold_boot_ms": null,
-          "warm_exec_p50_ms": null,
+          "ok": true,
+          "error": null,
+          "cold_boot_ms": 14624.9,
+          "warm_exec_p50_ms": 679.5,
           "git_clone_ms": null,
-          "workload_wall_ms": null,
-          "workload_inner_ms": null,
-          "workload_detail": null,
+          "workload_wall_ms": 717.2,
+          "workload_inner_ms": 44.0,
+          "workload_detail": {
+            "engine": "python3",
+            "arch": "x86_64",
+            "cpus": 2,
+            "cpu_ms": 16.1,
+            "json_ms": 7.1,
+            "fs_ms": 3.5,
+            "proc_ms": 17.4,
+            "total_ms": 44.0,
+            "digest": "fb36352dff0e"
+          },
           "suspend_resume_ms": null,
-          "teardown_ms": 530.1,
+          "teardown_ms": 518.1,
           "measured_usd": null,
-          "live_price_hr": null,
-          "meta": {}
+          "live_price_hr": 0.035,
+          "meta": {
+            "cost_basis": "live-spot"
+          }
         }
       ],
       "metrics": {
         "cold_boot_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 14624.9,
+          "p50": 14714.2,
+          "p95": 14794.6,
+          "max": 14803.5,
+          "mean": 14714.2
         },
         "warm_exec_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 679.5,
+          "p50": 685.5,
+          "p95": 691.0,
+          "max": 691.6,
+          "mean": 685.5
         },
         "git_clone_ms": {
           "n": 0,
@@ -513,28 +537,28 @@
           "mean": null
         },
         "workload_wall_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 703.5,
+          "p50": 710.4,
+          "p95": 716.5,
+          "max": 717.2,
+          "mean": 710.4
         },
         "workload_inner_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 42.3,
+          "p50": 43.1,
+          "p95": 43.9,
+          "max": 44.0,
+          "mean": 43.1
         },
         "e2e_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 15342.1,
+          "p50": 15424.5,
+          "p95": 15498.8,
+          "max": 15507.0,
+          "mean": 15424.5
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -545,21 +569,21 @@
           "mean": null
         },
         "teardown_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 495.7,
+          "p50": 506.9,
+          "p95": 517.0,
+          "max": 518.1,
+          "mean": 506.9
         }
       },
       "cost": {
-        "basis": "list-rate",
+        "basis": "live-spot",
         "billing_unit": "second",
-        "usd_per_hr_active": 0.025,
-        "usd_per_hr_50pct_idle": 0.025,
-        "usd_per_1k_short_tasks": 0.208,
-        "usd_per_1k_ci_checks": 1.25,
+        "usd_per_hr_active": 0.035,
+        "usd_per_hr_50pct_idle": 0.035,
+        "usd_per_1k_short_tasks": 0.438,
+        "usd_per_1k_ci_checks": 1.896,
         "measured_bench_usd": null
       }
     },
@@ -573,59 +597,83 @@
       "free_hours": 0,
       "free_cadence": null,
       "signup_url": "https://aws.amazon.com/ec2/spot/",
-      "status": "error",
-      "ok_rounds": 0,
+      "status": "ok",
+      "ok_rounds": 2,
       "total_rounds": 2,
       "rounds": [
         {
           "round_index": 1,
-          "ok": false,
-          "error": "AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-west-1:928413605543:instance/i-00bd39b37d8fe84b0 because no identity-based policy allows the ssm:SendCommand action",
-          "cold_boot_ms": null,
-          "warm_exec_p50_ms": null,
+          "ok": true,
+          "error": null,
+          "cold_boot_ms": 12949.8,
+          "warm_exec_p50_ms": 744.2,
           "git_clone_ms": null,
-          "workload_wall_ms": null,
-          "workload_inner_ms": null,
-          "workload_detail": null,
+          "workload_wall_ms": 688.0,
+          "workload_inner_ms": 40.6,
+          "workload_detail": {
+            "engine": "python3",
+            "arch": "x86_64",
+            "cpus": 2,
+            "cpu_ms": 14.7,
+            "json_ms": 6.6,
+            "fs_ms": 3.2,
+            "proc_ms": 16.1,
+            "total_ms": 40.6,
+            "digest": "fb36352dff0e"
+          },
           "suspend_resume_ms": null,
-          "teardown_ms": 634.2,
+          "teardown_ms": 598.2,
           "measured_usd": null,
-          "live_price_hr": null,
-          "meta": {}
+          "live_price_hr": 0.0539,
+          "meta": {
+            "cost_basis": "live-spot"
+          }
         },
         {
           "round_index": 2,
-          "ok": false,
-          "error": "AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-west-1:928413605543:instance/i-06f9a58ce83f508a7 because no identity-based policy allows the ssm:SendCommand action",
-          "cold_boot_ms": null,
-          "warm_exec_p50_ms": null,
+          "ok": true,
+          "error": null,
+          "cold_boot_ms": 12703.3,
+          "warm_exec_p50_ms": 728.0,
           "git_clone_ms": null,
-          "workload_wall_ms": null,
-          "workload_inner_ms": null,
-          "workload_detail": null,
+          "workload_wall_ms": 745.9,
+          "workload_inner_ms": 40.8,
+          "workload_detail": {
+            "engine": "python3",
+            "arch": "x86_64",
+            "cpus": 2,
+            "cpu_ms": 14.7,
+            "json_ms": 6.6,
+            "fs_ms": 3.2,
+            "proc_ms": 16.3,
+            "total_ms": 40.8,
+            "digest": "fb36352dff0e"
+          },
           "suspend_resume_ms": null,
-          "teardown_ms": 612.2,
+          "teardown_ms": 565.6,
           "measured_usd": null,
-          "live_price_hr": null,
-          "meta": {}
+          "live_price_hr": 0.0539,
+          "meta": {
+            "cost_basis": "live-spot"
+          }
         }
       ],
       "metrics": {
         "cold_boot_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 12703.3,
+          "p50": 12826.5,
+          "p95": 12937.5,
+          "max": 12949.8,
+          "mean": 12826.5
         },
         "warm_exec_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 728.0,
+          "p50": 736.1,
+          "p95": 743.4,
+          "max": 744.2,
+          "mean": 736.1
         },
         "git_clone_ms": {
           "n": 0,
@@ -636,28 +684,28 @@
           "mean": null
         },
         "workload_wall_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 688.0,
+          "p50": 717.0,
+          "p95": 743.0,
+          "max": 745.9,
+          "mean": 717.0
         },
         "workload_inner_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 40.6,
+          "p50": 40.7,
+          "p95": 40.8,
+          "max": 40.8,
+          "mean": 40.7
         },
         "e2e_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 13449.2,
+          "p50": 13543.5,
+          "p95": 13628.4,
+          "max": 13637.8,
+          "mean": 13543.5
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -668,21 +716,21 @@
           "mean": null
         },
         "teardown_ms": {
-          "n": 0,
-          "min": null,
-          "p50": null,
-          "p95": null,
-          "max": null,
-          "mean": null
+          "n": 2,
+          "min": 565.6,
+          "p50": 581.9,
+          "p95": 596.6,
+          "max": 598.2,
+          "mean": 581.9
         }
       },
       "cost": {
-        "basis": "list-rate",
+        "basis": "live-spot",
         "billing_unit": "second",
-        "usd_per_hr_active": 0.048,
-        "usd_per_hr_50pct_idle": 0.048,
-        "usd_per_1k_short_tasks": 0.4,
-        "usd_per_1k_ci_checks": 2.4,
+        "usd_per_hr_active": 0.0539,
+        "usd_per_hr_50pct_idle": 0.0539,
+        "usd_per_1k_short_tasks": 0.644,
+        "usd_per_1k_ci_checks": 2.89,
         "measured_bench_usd": null
       }
     },
@@ -704,20 +752,20 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 1.8,
-          "warm_exec_p50_ms": 1.1,
-          "git_clone_ms": 181.6,
-          "workload_wall_ms": 75.8,
-          "workload_inner_ms": 41.0,
+          "cold_boot_ms": 1.6,
+          "warm_exec_p50_ms": 1.0,
+          "git_clone_ms": 245.6,
+          "workload_wall_ms": 54.4,
+          "workload_inner_ms": 29.8,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 4,
-            "cpu_ms": 13.4,
-            "json_ms": 5.7,
-            "fs_ms": 9.2,
-            "proc_ms": 12.8,
-            "total_ms": 41.0,
+            "cpu_ms": 9.0,
+            "json_ms": 3.7,
+            "fs_ms": 7.0,
+            "proc_ms": 10.0,
+            "total_ms": 29.8,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
@@ -730,20 +778,20 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 1.4,
-          "warm_exec_p50_ms": 1.1,
-          "git_clone_ms": 146.1,
-          "workload_wall_ms": 78.9,
-          "workload_inner_ms": 41.4,
+          "cold_boot_ms": 1.0,
+          "warm_exec_p50_ms": 0.9,
+          "git_clone_ms": 230.1,
+          "workload_wall_ms": 54.3,
+          "workload_inner_ms": 29.8,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 4,
-            "cpu_ms": 13.1,
-            "json_ms": 5.6,
-            "fs_ms": 8.8,
-            "proc_ms": 13.9,
-            "total_ms": 41.4,
+            "cpu_ms": 8.9,
+            "json_ms": 3.8,
+            "fs_ms": 6.9,
+            "proc_ms": 10.1,
+            "total_ms": 29.8,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
@@ -756,51 +804,51 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 1.4,
-          "p50": 1.6,
-          "p95": 1.8,
-          "max": 1.8,
-          "mean": 1.6
+          "min": 1.0,
+          "p50": 1.3,
+          "p95": 1.6,
+          "max": 1.6,
+          "mean": 1.3
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 1.1,
-          "p50": 1.1,
-          "p95": 1.1,
-          "max": 1.1,
-          "mean": 1.1
+          "min": 0.9,
+          "p50": 0.9,
+          "p95": 1.0,
+          "max": 1.0,
+          "mean": 0.9
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 146.1,
-          "p50": 163.8,
-          "p95": 179.8,
-          "max": 181.6,
-          "mean": 163.8
+          "min": 230.1,
+          "p50": 237.8,
+          "p95": 244.8,
+          "max": 245.6,
+          "mean": 237.8
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 75.8,
-          "p50": 77.3,
-          "p95": 78.7,
-          "max": 78.9,
-          "mean": 77.3
+          "min": 54.3,
+          "p50": 54.3,
+          "p95": 54.4,
+          "max": 54.4,
+          "mean": 54.3
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 41.0,
-          "p50": 41.2,
-          "p95": 41.4,
-          "max": 41.4,
-          "mean": 41.2
+          "min": 29.8,
+          "p50": 29.8,
+          "p95": 29.8,
+          "max": 29.8,
+          "mean": 29.8
         },
         "e2e_ms": {
           "n": 2,
-          "min": 77.6,
-          "p50": 79.0,
-          "p95": 80.2,
-          "max": 80.3,
-          "mean": 79.0
+          "min": 55.3,
+          "p50": 55.6,
+          "p95": 56.0,
+          "max": 56.0,
+          "mean": 55.6
         },
         "suspend_resume_ms": {
           "n": 0,

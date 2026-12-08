@@ -1,23 +1,18 @@
 # Cloud Sandbox Benchmark Leaderboard
 
-Last run: **2026-12-08T09:33:04Z** (2 rounds/provider) · Catalog baseline: [Camilo Corzo (@Jccorzot) Nov 29, 2026 Sandbox Providers Rankings](https://x.com/Jccorzot/status/2127213811971088882)
+Last run: **2026-12-08T09:52:51Z** (2 rounds/provider) · Catalog baseline: [Camilo Corzo (@Jccorzot) Nov 29, 2026 Sandbox Providers Rankings](https://x.com/Jccorzot/status/2127213811971088882)
 
 ## Live & Reference Results
 
 | Provider | Status | Cold Boot (p50) | Warm Exec (p50) | Workload (p50) | E2E Task (p50) | Suspend/Resume | $/hr Active | $/1k Short (30s) | $/1k CI (3m) | Basis |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| GitHub Actions (ubuntu-latest) | `ok` | 2ms | 1ms | 77ms | 79ms | — | $0.3600 | $6.000 | $24.00 | `list-rate` |
-| Vercel Sandbox | `ok` | 697ms | 252ms | 378ms | 1.08s | — | $0.3410 | $2.936 | $17.14 | `list-rate` |
-| AWS Lambda MicroVMs | `ok` | 2.19s | 153ms | 269ms | 2.46s | — | $0.1763 | $1.616 | $8.96 | `billed` |
-| InstaBox | `ok` (`>10x slower`) | 19.86s | 2.03s | 2.16s | 22.02s | 13.22s | $0.0170 | $0.236 | $0.94 | `list-rate` |
+| GitHub Actions (ubuntu-latest) | `ok` | 1ms | 1ms | 54ms | 56ms | — | $0.3600 | $6.000 | $24.00 | `list-rate` |
+| Vercel Sandbox | `ok` | 1.01s | 434ms | 557ms | 1.57s | — | $0.3410 | $3.031 | $17.24 | `list-rate` |
+| AWS Lambda MicroVMs | `ok` | 2.16s | 133ms | 297ms | 2.46s | — | $0.1763 | $1.616 | $8.96 | `billed` |
+| InstaBox | `ok` | 5.77s | 1.98s | 1.93s | 7.71s | 27.70s | $0.0170 | $0.170 | $0.88 | `list-rate` |
+| AWS EC2 Spot (us-west-1) | `ok` (`>10x slower`) | 12.83s | 736ms | 717ms | 13.54s | — | $0.0539 | $0.644 | $2.89 | `live-spot` |
+| AWS EC2 Spot (us-east-2) | `ok` (`>10x slower`) | 14.71s | 686ms | 710ms | 15.42s | — | $0.0350 | $0.438 | $1.90 | `live-spot` |
 | fcvm (self-hosted reference) | `reference` | 185ms | 12ms | 420ms | 605ms | 185ms | $0.0080 | $0.069 | $0.40 | `reference` |
-| AWS EC2 Spot (us-east-2) | `error` | — | — | — | — | — | $0.0250 | $0.208 | $1.25 | `list-rate` |
-| AWS EC2 Spot (us-west-1) | `error` | — | — | — | — | — | $0.0480 | $0.400 | $2.40 | `list-rate` |
-
-## Weekly Shifts
-
-- **FAILED**: `AWS EC2 Spot (us-east-2)` failed all rounds (AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-east-2:928413605543:instance/i-0cd45bc72614b2cb1 because no identity-based policy allows the ssm:SendCommand action)
-- **FAILED**: `AWS EC2 Spot (us-west-1)` failed all rounds (AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-west-1:928413605543:instance/i-00bd39b37d8fe84b0 because no identity-based policy allows the ssm:SendCommand action)
 
 ## Pluggable & Watchlist Providers (Add Key to `sandbox-bench/providers` to Activate)
 
