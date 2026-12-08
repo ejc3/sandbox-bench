@@ -1,7 +1,7 @@
 {
   "schema": "sandbox-bench.v1",
-  "run_id": "202612080914-48f5",
-  "generated_at": "2026-12-08T09:14:34Z",
+  "run_id": "202612080933-89d2",
+  "generated_at": "2026-12-08T09:33:04Z",
   "date": "2026-12-08",
   "rounds": 2,
   "catalog_source": "Camilo Corzo (@Jccorzot) Nov 29, 2026 Sandbox Providers Rankings",
@@ -25,24 +25,24 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 5497.4,
-          "warm_exec_p50_ms": 1957.1,
-          "git_clone_ms": 2522.8,
-          "workload_wall_ms": 2017.0,
-          "workload_inner_ms": 22.8,
+          "cold_boot_ms": 6197.0,
+          "warm_exec_p50_ms": 2055.9,
+          "git_clone_ms": 2487.8,
+          "workload_wall_ms": 2210.5,
+          "workload_inner_ms": 35.6,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 11.4,
-            "json_ms": 3.1,
-            "fs_ms": 3.6,
-            "proc_ms": 4.7,
-            "total_ms": 22.8,
+            "cpu_ms": 14.4,
+            "json_ms": 7.2,
+            "fs_ms": 6.8,
+            "proc_ms": 7.3,
+            "total_ms": 35.6,
             "digest": "fb36352dff0e"
           },
-          "suspend_resume_ms": 23916.2,
-          "teardown_ms": 81.1,
+          "suspend_resume_ms": 6144.2,
+          "teardown_ms": 263.1,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -51,24 +51,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 33800.9,
-          "warm_exec_p50_ms": 1843.8,
-          "git_clone_ms": 2283.2,
-          "workload_wall_ms": 1807.5,
-          "workload_inner_ms": 25.2,
+          "cold_boot_ms": 33530.9,
+          "warm_exec_p50_ms": 2003.1,
+          "git_clone_ms": 2548.6,
+          "workload_wall_ms": 2107.0,
+          "workload_inner_ms": 23.6,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 11.5,
-            "json_ms": 4.5,
-            "fs_ms": 4.0,
-            "proc_ms": 5.1,
-            "total_ms": 25.2,
+            "cpu_ms": 11.1,
+            "json_ms": 4.1,
+            "fs_ms": 3.7,
+            "proc_ms": 4.7,
+            "total_ms": 23.6,
             "digest": "fb36352dff0e"
           },
-          "suspend_resume_ms": 4973.3,
-          "teardown_ms": 79.6,
+          "suspend_resume_ms": 20293.8,
+          "teardown_ms": 15743.1,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -77,67 +77,67 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 5497.4,
-          "p50": 19649.2,
-          "p95": 32385.7,
-          "max": 33800.9,
-          "mean": 19649.2
+          "min": 6197.0,
+          "p50": 19864.0,
+          "p95": 32164.2,
+          "max": 33530.9,
+          "mean": 19864.0
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 1843.8,
-          "p50": 1900.4,
-          "p95": 1951.4,
-          "max": 1957.1,
-          "mean": 1900.4
+          "min": 2003.1,
+          "p50": 2029.5,
+          "p95": 2053.3,
+          "max": 2055.9,
+          "mean": 2029.5
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 2283.2,
-          "p50": 2403.0,
-          "p95": 2510.8,
-          "max": 2522.8,
-          "mean": 2403.0
+          "min": 2487.8,
+          "p50": 2518.2,
+          "p95": 2545.6,
+          "max": 2548.6,
+          "mean": 2518.2
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 1807.5,
-          "p50": 1912.2,
-          "p95": 2006.5,
-          "max": 2017.0,
-          "mean": 1912.2
+          "min": 2107.0,
+          "p50": 2158.8,
+          "p95": 2205.3,
+          "max": 2210.5,
+          "mean": 2158.8
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 22.8,
-          "p50": 24.0,
-          "p95": 25.1,
-          "max": 25.2,
-          "mean": 24.0
+          "min": 23.6,
+          "p50": 29.6,
+          "p95": 35.0,
+          "max": 35.6,
+          "mean": 29.6
         },
         "e2e_ms": {
           "n": 2,
-          "min": 7514.4,
-          "p50": 21561.4,
-          "p95": 34203.7,
-          "max": 35608.4,
-          "mean": 21561.4
+          "min": 8407.5,
+          "p50": 22022.7,
+          "p95": 34276.4,
+          "max": 35637.9,
+          "mean": 22022.7
         },
         "suspend_resume_ms": {
           "n": 2,
-          "min": 4973.3,
-          "p50": 14444.8,
-          "p95": 22969.1,
-          "max": 23916.2,
-          "mean": 14444.8
+          "min": 6144.2,
+          "p50": 13219.0,
+          "p95": 19586.3,
+          "max": 20293.8,
+          "mean": 13219.0
         },
         "teardown_ms": {
           "n": 2,
-          "min": 79.6,
-          "p50": 80.3,
-          "p95": 81.0,
-          "max": 81.1,
-          "mean": 80.3
+          "min": 263.1,
+          "p50": 8003.1,
+          "p95": 14969.1,
+          "max": 15743.1,
+          "mean": 8003.1
         }
       },
       "cost": {
@@ -168,24 +168,24 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 731.5,
-          "warm_exec_p50_ms": 379.1,
-          "git_clone_ms": 383.6,
-          "workload_wall_ms": 452.0,
-          "workload_inner_ms": 47.1,
+          "cold_boot_ms": 491.7,
+          "warm_exec_p50_ms": 281.2,
+          "git_clone_ms": 288.9,
+          "workload_wall_ms": 346.1,
+          "workload_inner_ms": 49.2,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 19.1,
-            "json_ms": 6.2,
-            "fs_ms": 6.0,
-            "proc_ms": 15.8,
-            "total_ms": 47.1,
+            "cpu_ms": 19.9,
+            "json_ms": 7.2,
+            "fs_ms": 6.6,
+            "proc_ms": 15.5,
+            "total_ms": 49.2,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 215.0,
+          "teardown_ms": 96.6,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -194,24 +194,24 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 894.1,
-          "warm_exec_p50_ms": 454.0,
-          "git_clone_ms": 593.0,
-          "workload_wall_ms": 744.5,
-          "workload_inner_ms": 121.6,
+          "cold_boot_ms": 902.6,
+          "warm_exec_p50_ms": 223.6,
+          "git_clone_ms": 365.7,
+          "workload_wall_ms": 410.4,
+          "workload_inner_ms": 50.3,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 57.5,
-            "json_ms": 13.1,
-            "fs_ms": 12.9,
-            "proc_ms": 38.0,
-            "total_ms": 121.6,
+            "cpu_ms": 19.6,
+            "json_ms": 6.4,
+            "fs_ms": 6.6,
+            "proc_ms": 17.8,
+            "total_ms": 50.3,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
-          "teardown_ms": 182.7,
+          "teardown_ms": 99.5,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -220,51 +220,51 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 731.5,
-          "p50": 812.8,
-          "p95": 886.0,
-          "max": 894.1,
-          "mean": 812.8
+          "min": 491.7,
+          "p50": 697.1,
+          "p95": 882.1,
+          "max": 902.6,
+          "mean": 697.1
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 379.1,
-          "p50": 416.6,
-          "p95": 450.3,
-          "max": 454.0,
-          "mean": 416.6
+          "min": 223.6,
+          "p50": 252.4,
+          "p95": 278.3,
+          "max": 281.2,
+          "mean": 252.4
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 383.6,
-          "p50": 488.3,
-          "p95": 582.5,
-          "max": 593.0,
-          "mean": 488.3
+          "min": 288.9,
+          "p50": 327.3,
+          "p95": 361.9,
+          "max": 365.7,
+          "mean": 327.3
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 452.0,
-          "p50": 598.2,
-          "p95": 729.9,
-          "max": 744.5,
-          "mean": 598.2
+          "min": 346.1,
+          "p50": 378.2,
+          "p95": 407.2,
+          "max": 410.4,
+          "mean": 378.2
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 47.1,
-          "p50": 84.3,
-          "p95": 117.9,
-          "max": 121.6,
-          "mean": 84.3
+          "min": 49.2,
+          "p50": 49.8,
+          "p95": 50.2,
+          "max": 50.3,
+          "mean": 49.8
         },
         "e2e_ms": {
           "n": 2,
-          "min": 1183.5,
-          "p50": 1411.0,
-          "p95": 1615.8,
-          "max": 1638.6,
-          "mean": 1411.0
+          "min": 837.8,
+          "p50": 1075.4,
+          "p95": 1289.2,
+          "max": 1313.0,
+          "mean": 1075.4
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -276,11 +276,11 @@
         },
         "teardown_ms": {
           "n": 2,
-          "min": 182.7,
-          "p50": 198.8,
-          "p95": 213.4,
-          "max": 215.0,
-          "mean": 198.8
+          "min": 96.6,
+          "p50": 98.0,
+          "p95": 99.4,
+          "max": 99.5,
+          "mean": 98.0
         }
       },
       "cost": {
@@ -311,25 +311,25 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 2547.2,
-          "warm_exec_p50_ms": 213.1,
+          "cold_boot_ms": 2131.7,
+          "warm_exec_p50_ms": 190.1,
           "git_clone_ms": null,
-          "workload_wall_ms": 351.4,
-          "workload_inner_ms": 86.6,
+          "workload_wall_ms": 266.5,
+          "workload_inner_ms": 96.6,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 31.6,
-            "json_ms": 11.1,
-            "fs_ms": 14.0,
-            "proc_ms": 29.9,
-            "total_ms": 86.6,
+            "cpu_ms": 34.2,
+            "json_ms": 11.4,
+            "fs_ms": 19.0,
+            "proc_ms": 32.0,
+            "total_ms": 96.6,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
           "teardown_ms": 0.0,
-          "measured_usd": 1.3169818006250002e-05,
+          "measured_usd": 1.4295861924999999e-05,
           "live_price_hr": 0.1762503525,
           "meta": {
             "cost_basis": "billed"
@@ -339,25 +339,25 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 2422.5,
-          "warm_exec_p50_ms": 200.2,
+          "cold_boot_ms": 2252.3,
+          "warm_exec_p50_ms": 115.3,
           "git_clone_ms": null,
-          "workload_wall_ms": 346.7,
-          "workload_inner_ms": 90.9,
+          "workload_wall_ms": 271.7,
+          "workload_inner_ms": 93.5,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 2,
-            "cpu_ms": 33.4,
-            "json_ms": 11.9,
-            "fs_ms": 14.1,
-            "proc_ms": 31.5,
-            "total_ms": 90.9,
+            "cpu_ms": 34.2,
+            "json_ms": 11.8,
+            "fs_ms": 14.8,
+            "proc_ms": 32.7,
+            "total_ms": 93.5,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
           "teardown_ms": 0.0,
-          "measured_usd": 1.4589612512500002e-05,
+          "measured_usd": 1.463857094375e-05,
           "live_price_hr": 0.1762503525,
           "meta": {
             "cost_basis": "billed"
@@ -367,19 +367,19 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 2422.5,
-          "p50": 2484.8,
-          "p95": 2541.0,
-          "max": 2547.2,
-          "mean": 2484.8
+          "min": 2131.7,
+          "p50": 2192.0,
+          "p95": 2246.3,
+          "max": 2252.3,
+          "mean": 2192.0
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 200.2,
-          "p50": 206.6,
-          "p95": 212.5,
-          "max": 213.1,
-          "mean": 206.6
+          "min": 115.3,
+          "p50": 152.7,
+          "p95": 186.4,
+          "max": 190.1,
+          "mean": 152.7
         },
         "git_clone_ms": {
           "n": 0,
@@ -391,27 +391,27 @@
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 346.7,
-          "p50": 349.0,
-          "p95": 351.2,
-          "max": 351.4,
-          "mean": 349.0
+          "min": 266.5,
+          "p50": 269.1,
+          "p95": 271.4,
+          "max": 271.7,
+          "mean": 269.1
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 86.6,
-          "p50": 88.8,
-          "p95": 90.7,
-          "max": 90.9,
-          "mean": 88.8
+          "min": 93.5,
+          "p50": 95.0,
+          "p95": 96.4,
+          "max": 96.6,
+          "mean": 95.0
         },
         "e2e_ms": {
           "n": 2,
-          "min": 2769.2,
-          "p50": 2833.9,
-          "p95": 2892.1,
-          "max": 2898.6,
-          "mean": 2833.9
+          "min": 2398.2,
+          "p50": 2461.1,
+          "p95": 2517.7,
+          "max": 2524.0,
+          "mean": 2461.1
         },
         "suspend_resume_ms": {
           "n": 0,
@@ -437,7 +437,7 @@
         "usd_per_hr_50pct_idle": 0.1763,
         "usd_per_1k_short_tasks": 1.616,
         "usd_per_1k_ci_checks": 8.959,
-        "measured_bench_usd": 2.8e-05
+        "measured_bench_usd": 2.9e-05
       }
     },
     {
@@ -457,7 +457,7 @@
         {
           "round_index": 1,
           "ok": false,
-          "error": "RuntimeError: EC2 Spot launch failed in us-east-2: An error occurred (UnauthorizedOperation) when calling the RunInstances operation: You are not authorized to perform this operation. User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ec2:RunInstances on resource: arn:aws:ec2:us-east-2:928413605543:volume/* because no identity-based policy allows the ec2:RunInstances action. Encoded authorization failure message: 1F_jB1B9izxf7uN6ZTsYI2upiEs3dyhasrufaV2aIiPaeUSAOPzmdT_LgEkrgNwG-XDFDyHRCTyLOrL1ZHRcHnrw-anpmiJLiohLFN6vrvN8Pe1nnW8Ys73e7RGHBZRUdflb-D94q10YD3TSukR0gIwCZpHeAP9X95wzAV9qwayqgUtYlCUJxZce9ENyb4KGGG-BmSBNpgWZIvTpo-MKubnhGh3A5ijxCyW5f9hW70ZfAeYeoYNBfcIbCdj39B56CKACXNOvP3Ilw9ulyl1S6S8De_47vtllvxZE52PfEvu5ajlV_DmNwOCi-MGJPc-W219ewK5cmwqrSM9pxeGS6x-Xa4FqD7rABHL9i-GLSYzvjGxazzb8XlSj1oXRkiYTagPl6d6o3rAC4PiCg35jGgtSROvsO_FldDdnPvFEK_wNHoORKPG2YEn-dMEYjPmahn0mZ6zIhZQ-LnNeIc79lw5FYSxDkY5aHB33vze7vKI_VbXOp56QR-TkfEmoW1AhjegRpAmzeyK3_qSlF-W_58o3jsvAUXkEWD_IQAKbfkC8uzq0lPMlVhW7QYYZIe3Db7TVOSWYTao5cS46JU6JlAM88m85yjWIagvKLb3kIwM_UE8TY2DHTDbMqqpCxOrjDFVn4zEG4wb6GNV8dKlTvFMe-a8Diz8xz4ejVVXrOpwt-h8gFNoCl_8NWU31l7WobaiyypVtag0HEEqbCAwvCVVw8uO7oG4bWCysHJIvulb-Nk3GQ2tNc9mkbg",
+          "error": "AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-east-2:928413605543:instance/i-0cd45bc72614b2cb1 because no identity-based policy allows the ssm:SendCommand action",
           "cold_boot_ms": null,
           "warm_exec_p50_ms": null,
           "git_clone_ms": null,
@@ -465,7 +465,7 @@
           "workload_inner_ms": null,
           "workload_detail": null,
           "suspend_resume_ms": null,
-          "teardown_ms": null,
+          "teardown_ms": 535.5,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -473,7 +473,7 @@
         {
           "round_index": 2,
           "ok": false,
-          "error": "RuntimeError: EC2 Spot launch failed in us-east-2: An error occurred (UnauthorizedOperation) when calling the RunInstances operation: You are not authorized to perform this operation. User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ec2:RunInstances on resource: arn:aws:ec2:us-east-2:928413605543:volume/* because no identity-based policy allows the ec2:RunInstances action. Encoded authorization failure message: cdDCcwmy9ZQ-ex0LyrJuLU40elzRMzO4FRkNMBwEG698y5H3hIwUEjuTFJfWfR0HpMwDndEHoetX4GhRfSGitcIBo9WKC8UDWOvZDq7KP8r5-mW_7cDiHChOQBfQ0xlBe3vhTSGCx0COmBp2XtGNMek-lPCFgbqJwa6UN2jKFMqHaPylvh_20oXqQ9bj3OPtvuLNm649HqUl6LJijlBcak4yq6JhckkMMitmrN20VntOeNEQihBP5Q1QM2zZkx-2-WOHrPB6xL2ZD8FzDkgZdhTTESHXuh-bvVkMWl2oegzTMgRaT9OfX-DWQIoWmkhtmUbtl2pfSTO_e2GeuxolsYyGim9i1TWDyxM6ZfqMKzSvpMH1Ho4AclZ0qmEGQZ4FP-L8m0IlYBK_rAm4xPwbgOqZ0r-FnKUElAtgnj5CEUFQN3iC4dP73gLikNPrBrzutO538QMdVTUPOOuKp9D4Qy2EOVvkRWkCxp2dEe6IRt6QGgqknLVkF4HzFrONYpDgASkR38d1CzWC0onwhRCFG73GmcQDm83as5V8ScXxS1WS2JTxqF8AI-fFsxVkJkl9qjx3O50JOjLsSg2gpny_3YswHjguSB-xmdrz8D3yBpVb4Ct6QLJ0nGVRlqGXLSqstYt0BV_inVGEyaDQ3chZMHoRdoZmeGpkjDNdp_nWaHo4bB8Jv8Vvn0mkSJEKTfJTV2yVwRObTVWeyEpiKyANmCt4qIQ0LLguQSGzeLY0_3GRRdli1LitUE4A",
+          "error": "AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-east-2:928413605543:instance/i-0ef7c67cf606eec51 because no identity-based policy allows the ssm:SendCommand action",
           "cold_boot_ms": null,
           "warm_exec_p50_ms": null,
           "git_clone_ms": null,
@@ -481,7 +481,7 @@
           "workload_inner_ms": null,
           "workload_detail": null,
           "suspend_resume_ms": null,
-          "teardown_ms": null,
+          "teardown_ms": 530.1,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -580,7 +580,7 @@
         {
           "round_index": 1,
           "ok": false,
-          "error": "RuntimeError: EC2 Spot launch failed in us-west-1: An error occurred (UnauthorizedOperation) when calling the RunInstances operation: You are not authorized to perform this operation. User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ec2:RunInstances on resource: arn:aws:ec2:us-west-1:928413605543:volume/* because no identity-based policy allows the ec2:RunInstances action. Encoded authorization failure message: cseeuzDS76vOWWh02S4jI1x106BZVSnc6VWv9mYCZ6Tehd561y2zc_1nwKijJhlej3LVg8W_NzFhjbpYp8xTnfeqwO6GgLV0Xk5rx24rLcNqx9Rk8XaJhucIgtWUI4tFRHBdi1f3uBB75QoLvWwzAxFXAJF_o3Ht6mocMlBWeOpFoscXZXju4SVHYOP8KAS9mMNH-DODaT7oRdiZltAVm6dxcOp9n5PKb4ldcCFvGtbDNA23G5LmoDODs9esDCswiqYw-jNREHguR-fW-9mj-_NDvsY71rvqguv6XqsQ8ZXxhh_juX6S82-jBOiqXqwxyIGKULKiTL0cpGkHoUXIGSod5Xx_dUFGw5iImg0arA2rPhLkCGiS8kRtHNdY9e1JFKPSeCwgWgcIh7yJS-wh2aHPIJcnqof8JqbjywfezwoDh8ZboZR1WCoU_0C-CMwViXhgWz-wobtJT2YuzQ9ivJeM36o4vo48tAXmp8194VaGYUUpsNNSy2fgHe4yeBEDLnpYKxORazx2g8H--13DzAxCZJe-fRswoA_GX7dxF_1RzAIRNdlsC63_lzTklBA6jaxnj1lK2cVtd6OoTLs3pGHGcxEqRNIvF_YIjm9wVYbclQmooafuCIGxKo4C89DvsMBFoig79tOj1dfwefPh_NlXIjvQ4loNzfO7XWliKqIMVNS6vUF2m5DaQSGToCmoS3S-zENa-ijmZ558EDAiRzrJQI9HPVanDMbiXq7H4sTxplBLq5K8byAZOA",
+          "error": "AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-west-1:928413605543:instance/i-00bd39b37d8fe84b0 because no identity-based policy allows the ssm:SendCommand action",
           "cold_boot_ms": null,
           "warm_exec_p50_ms": null,
           "git_clone_ms": null,
@@ -588,7 +588,7 @@
           "workload_inner_ms": null,
           "workload_detail": null,
           "suspend_resume_ms": null,
-          "teardown_ms": null,
+          "teardown_ms": 634.2,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -596,7 +596,7 @@
         {
           "round_index": 2,
           "ok": false,
-          "error": "RuntimeError: EC2 Spot launch failed in us-west-1: An error occurred (UnauthorizedOperation) when calling the RunInstances operation: You are not authorized to perform this operation. User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ec2:RunInstances on resource: arn:aws:ec2:us-west-1:928413605543:volume/* because no identity-based policy allows the ec2:RunInstances action. Encoded authorization failure message: BBY1ZSqsIhPpf3X0MrBaJtZw_Olc3mOh2g4cikp6QoChgPbjy92sJu-WM0BniQ7DBt4c9pueol_IBmd_ZtldjcMxBXCi_4ddkJm-pi9kKgvKj2_PntLIEniXZRLgkQZCd6x0ixKxflnTFaN21ZWiqy7Mi3x1g3fyWWON6Mo0cy-Rc6s9HN5phFByvAreAXgLkqlFj-JjB8mTd3Oa4Vr1dAQpwu5o8rPIILXDUYwATFLV2yZV1I4qixSG38D0W4B8Ucvngqp2ur8xzJEPrdVvGJj3Sw8fSNtGcNwwPr0GRZMtzjhmUtby25XBjoFrMoeEAHsvDZuLxSgITvTpW1YbyjW_WHbZqCYHLXlFtwJYHal-JIf43P-1Q7zKF_lEdUIeX5AynuveEx_LFmWoMQpW7rTR8uN6Eyps73npXrnzaWi-DJRedbyfY4hPuVr5zxJkvNXeD7RlG5G-m14Q4CPd5snmi7oVe6-1Cq4M6sPFeGPgrPH_tNSl3MPcNGPX-O1GblVUpxUlFdZU3y4GPyR0GR3cLHnz_ZN5iHQpISyyRc4geYIzW8D72JwHZ3wViuyt5irlrH1wDcAReLiXu0A8q6j2j3PcG2FF45KRyg7qN6UbTkA0LccRKnZPG2eLugNYGYkdT_U08B78PUhzvd9kN1cNAU2JC6Fln2c7lb8xQFtfNxSgXHUpeEEzXW5eeE_WVb5DWBRslsJbAQEMEaGr17nK6doRCtISakky7UpTGvj-hfbtbA-SoHRIGQ",
+          "error": "AccessDeniedException: An error occurred (AccessDeniedException) when calling the SendCommand operation: User: arn:aws:sts::928413605543:assumed-role/sandbox-bench-runner/GitHubActions is not authorized to perform: ssm:SendCommand on resource: arn:aws:ec2:us-west-1:928413605543:instance/i-06f9a58ce83f508a7 because no identity-based policy allows the ssm:SendCommand action",
           "cold_boot_ms": null,
           "warm_exec_p50_ms": null,
           "git_clone_ms": null,
@@ -604,7 +604,7 @@
           "workload_inner_ms": null,
           "workload_detail": null,
           "suspend_resume_ms": null,
-          "teardown_ms": null,
+          "teardown_ms": 612.2,
           "measured_usd": null,
           "live_price_hr": null,
           "meta": {}
@@ -704,20 +704,20 @@
           "round_index": 1,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 2.2,
-          "warm_exec_p50_ms": 1.4,
-          "git_clone_ms": 328.2,
-          "workload_wall_ms": 98.1,
-          "workload_inner_ms": 55.3,
+          "cold_boot_ms": 1.8,
+          "warm_exec_p50_ms": 1.1,
+          "git_clone_ms": 181.6,
+          "workload_wall_ms": 75.8,
+          "workload_inner_ms": 41.0,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 4,
-            "cpu_ms": 18.9,
-            "json_ms": 7.2,
-            "fs_ms": 13.5,
-            "proc_ms": 15.7,
-            "total_ms": 55.3,
+            "cpu_ms": 13.4,
+            "json_ms": 5.7,
+            "fs_ms": 9.2,
+            "proc_ms": 12.8,
+            "total_ms": 41.0,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
@@ -730,20 +730,20 @@
           "round_index": 2,
           "ok": true,
           "error": null,
-          "cold_boot_ms": 1.9,
-          "warm_exec_p50_ms": 1.4,
-          "git_clone_ms": 339.4,
-          "workload_wall_ms": 96.4,
-          "workload_inner_ms": 54.5,
+          "cold_boot_ms": 1.4,
+          "warm_exec_p50_ms": 1.1,
+          "git_clone_ms": 146.1,
+          "workload_wall_ms": 78.9,
+          "workload_inner_ms": 41.4,
           "workload_detail": {
             "engine": "python3",
             "arch": "x86_64",
             "cpus": 4,
-            "cpu_ms": 18.9,
-            "json_ms": 6.8,
-            "fs_ms": 13.2,
-            "proc_ms": 15.6,
-            "total_ms": 54.5,
+            "cpu_ms": 13.1,
+            "json_ms": 5.6,
+            "fs_ms": 8.8,
+            "proc_ms": 13.9,
+            "total_ms": 41.4,
             "digest": "fb36352dff0e"
           },
           "suspend_resume_ms": null,
@@ -756,51 +756,51 @@
       "metrics": {
         "cold_boot_ms": {
           "n": 2,
-          "min": 1.9,
-          "p50": 2.0,
-          "p95": 2.2,
-          "max": 2.2,
-          "mean": 2.0
+          "min": 1.4,
+          "p50": 1.6,
+          "p95": 1.8,
+          "max": 1.8,
+          "mean": 1.6
         },
         "warm_exec_ms": {
           "n": 2,
-          "min": 1.4,
-          "p50": 1.4,
-          "p95": 1.4,
-          "max": 1.4,
-          "mean": 1.4
+          "min": 1.1,
+          "p50": 1.1,
+          "p95": 1.1,
+          "max": 1.1,
+          "mean": 1.1
         },
         "git_clone_ms": {
           "n": 2,
-          "min": 328.2,
-          "p50": 333.8,
-          "p95": 338.8,
-          "max": 339.4,
-          "mean": 333.8
+          "min": 146.1,
+          "p50": 163.8,
+          "p95": 179.8,
+          "max": 181.6,
+          "mean": 163.8
         },
         "workload_wall_ms": {
           "n": 2,
-          "min": 96.4,
-          "p50": 97.2,
-          "p95": 98.0,
-          "max": 98.1,
-          "mean": 97.2
+          "min": 75.8,
+          "p50": 77.3,
+          "p95": 78.7,
+          "max": 78.9,
+          "mean": 77.3
         },
         "workload_inner_ms": {
           "n": 2,
-          "min": 54.5,
-          "p50": 54.9,
-          "p95": 55.3,
-          "max": 55.3,
-          "mean": 54.9
+          "min": 41.0,
+          "p50": 41.2,
+          "p95": 41.4,
+          "max": 41.4,
+          "mean": 41.2
         },
         "e2e_ms": {
           "n": 2,
-          "min": 98.3,
-          "p50": 99.3,
-          "p95": 100.2,
-          "max": 100.3,
-          "mean": 99.3
+          "min": 77.6,
+          "p50": 79.0,
+          "p95": 80.2,
+          "max": 80.3,
+          "mean": 79.0
         },
         "suspend_resume_ms": {
           "n": 0,
